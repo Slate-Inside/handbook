@@ -1,6 +1,6 @@
 # Guide du testeur
 
-Les testeurs (et les contributeurs qui aident en testant) essaient Raye Linux
+Les testeurs (et les contributeurs qui aident en testant) essaient SlateOS
 avant tout le monde et nous disent ce qui casse. Un bon rapport vaut autant
 qu'un correctif.
 
@@ -21,7 +21,7 @@ Lisez **Signaler un problème** dans ce manuel avant d'en avoir besoin.
 2. **Ce que vous attendiez.**
 3. **Ce qui s'est passé**, avec une capture d'écran ou une courte vidéo si
    possible.
-4. **Votre PC** : modèle, GPU, version de Raye et canal.
+4. **Votre PC** : modèle, GPU, version de Slate et canal.
 5. **Journaux** quand le guide les demande (`journalctl -b` ou le journal de
    l'application).
 

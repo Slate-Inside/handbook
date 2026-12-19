@@ -15,7 +15,7 @@ passe du disque.
 
 L'installation crée une **clé de récupération** : huit groupes de six
 chiffres, affichés par la fenêtre qui s'ouvre à votre première connexion.
-Raye la garde dans **.local/share/raye/recovery-key**, dans votre dossier
+Slate la garde dans **.local/share/slate/recovery-key**, dans votre dossier
 personnel. Elle ouvre le disque si vous oubliez son mot de passe : tapez-la
 à la place du mot de passe, à l'écran de démarrage.
 
@@ -26,13 +26,13 @@ le rappelle tant que le fichier est là.
 
 ## Si l'ordinateur plante
 
-L'écran devient violet et l'œil Raye s'affiche : vos fichiers sont en
+L'écran devient gris et l'œil Slate s'affiche : vos fichiers sont en
 sécurité et l'ordinateur redémarre seul après 30 secondes.
 
-## Le noyau Raye (facultatif)
+## Le noyau Slate (facultatif)
 
-**Paramètres → Pilotes → Noyau Raye** propose le même noyau, avec l'écran de
-plantage Raye. Avec le démarrage sécurisé, il faut enregistrer la clé Raye
+**Paramètres → Pilotes → Noyau Slate** propose le même noyau, avec l'écran de
+plantage Slate. Avec le démarrage sécurisé, il faut enregistrer la clé Slate
 une fois : au redémarrage, un écran bleu apparaît. Appuyez sur une touche
 **dans les 10 secondes**, choisissez **Enroll MOK**, **Continue**, **Yes**,
 tapez le code à 6 chiffres affiché par Paramètres, puis **Reboot**. Le noyau
@@ -42,24 +42,24 @@ d'origine reste installé en secours.
 
 Avec Secure Boot activé, un démarrage qui s'arrête sur
 `error: bad shim lock signature` / `you need to load the kernel first`
-veut dire que le firmware ne connaît pas la clé Raye : le noyau Raye est
+veut dire que le firmware ne connaît pas la clé Slate : le noyau Slate est
 signé, mais sa clé doit être enrôlée une fois (un MOK). Cela arrive
-quand Secure Boot était désactivé pendant la mise en place du noyau Raye
+quand Secure Boot était désactivé pendant la mise en place du noyau Slate
 puis est activé ensuite, ou quand les clés du firmware ont été
 réinitialisées.
 
 1. Redémarrez, ouvrez la configuration du firmware et **désactivez**
    Secure Boot.
-2. Démarrez Raye, ouvrez **Paramètres → Pilotes → Noyau Raye** et
+2. Démarrez Slate, ouvrez **Paramètres → Pilotes → Noyau Slate** et
    enrôlez la clé comme décrit plus haut (ou, dans un terminal :
-   `sudo mokutil --import /usr/share/raye/kernel/raye-boot.der`, choisissez
+   `sudo mokutil --import /usr/share/slate/kernel/slate-boot.der`, choisissez
    un mot de passe à usage unique, redémarrez, puis **Enroll MOK** et
    saisissez ce mot de passe).
 3. Redémarrez encore une fois, puis **réactivez** Secure Boot.
 
-Désormais Raye garde le noyau signé d'Ubuntu en secours tant que la clé
+Désormais Slate garde le noyau signé d'Ubuntu en secours tant que la clé
 n'est pas réellement enrôlée. La clé (partie publique) est aussi sur
-https://dl.rayelinux.com/keys/ ; le noyau et ses modules sont toujours
+https://dl.slateos.invalid/keys/ ; le noyau et ses modules sont toujours
 signés, rien n'a besoin d'être laissé non signé.
 
 ## Démarrer sur Windows
@@ -71,7 +71,7 @@ redémarre directement dessus, une seule fois.
 
 Les changements qui touchent tout le système (installer pour tout le
 monde, le pare-feu, le menu de démarrage) s'exécutent en tant que
-**root**, le compte du système. Raye demande d'abord : une fenêtre nomme
+**root**, le compte du système. Slate demande d'abord : une fenêtre nomme
 le programme et demande un mot de passe.
 
 - Un **utilisateur sudo** tape son propre mot de passe. Le compte créé à

@@ -3,8 +3,8 @@
 C'est une version bêta : la chose la plus utile que vous puissiez en
 faire, c'est dire ce qui a mal tourné. Deux portes, lues toutes les deux :
 
-- un ticket sur **https://github.com/Raye-Linux/releases/issues**
-- un courriel à **bonjour@rayelinux.com**
+- un ticket sur **https://github.com/Slate-Inside/releases/issues**
+- un courriel à **bonjour@slateos.invalid**
 
 ## Quoi écrire
 
@@ -24,16 +24,16 @@ téléphone si l'ordinateur est bloqué.
 **Paramètres → Système → Informations système** a un bouton **Copier** à
 côté de chacun de ses deux blocs. Le premier copie l'ordinateur :
 processeur, mémoire, carte graphique, stockage, modèle. Le second copie le
-côté Raye, dont la ligne **Version**, qui dit exactement sur quelle
+côté Slate, dont la ligne **Version**, qui dit exactement sur quelle
 version vous êtes. Collez les deux dans le signalement et personne n'aura
 besoin de demander.
 
-## Après l'écran violet
+## Après l'écran gris
 
-Quand l'écran devient violet et que l'ordinateur redémarre seul, Raye en
+Quand l'écran devient gris et que l'ordinateur redémarre seul, Slate en
 écrit un compte rendu. La notification qui suit a un bouton **Détails**
 qui l'ouvre ; il est aussi dans
-`~/.local/share/raye/crash-reports/`, un fichier texte par redémarrage,
+`~/.local/share/slate/crash-reports/`, un fichier texte par redémarrage,
 nommé d'après la date et l'heure. Joignez le plus récent.
 
 Les détails de certains problèmes ne se lisent qu'en tant que root. La
@@ -41,7 +41,7 @@ notification le dit et donne le chemin quand c'est le cas.
 
 ## Si c'est l'installation qui a échoué
 
-Une fois Raye installé, l'installation laisse son propre journal dans
+Une fois Slate installé, l'installation laisse son propre journal dans
 `/var/log/installer/session.log`, lisible seulement en tant que root. Sur un
 ordinateur où l'installation n'est jamais allée au bout, ce fichier
 n'existe pas : notez ce qu'affichait le dernier écran, et à quelle étape.
@@ -49,6 +49,6 @@ n'existe pas : notez ce qu'affichait le dernier écran, et à quelle étape.
 ## Une chose à ne pas envoyer
 
 Rien ici ne demande de mot de passe, et rien ici ne demande votre **clé
-de récupération**. Aucun compte rendu de Raye n'en contient. Si vous
+de récupération**. Aucun compte rendu de Slate n'en contient. Si vous
 copiez des fichiers de votre dossier personnel pour les joindre, laissez
-`.local/share/raye/recovery-key` où il est - voir [Sécurité](05-securite.md).
+`.local/share/slate/recovery-key` où il est - voir [Sécurité](05-securite.md).

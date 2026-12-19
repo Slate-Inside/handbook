@@ -1,9 +1,9 @@
-# Ce que Raye ne fait pas (encore)
+# Ce que Slate ne fait pas (encore)
 
-Quelques fonctions de Windows n'ont pas d'équivalent dans Raye. Plutôt
+Quelques fonctions de Windows n'ont pas d'équivalent dans Slate. Plutôt
 qu'un bouton qui ne fait rien, les Paramètres affichent **Non disponible
-sur Raye** et renvoient ici. Chaque partie dit ce que fait Windows,
-pourquoi Raye ne le fait pas et quoi utiliser à la place.
+sur Slate** et renvoient ici. Chaque partie dit ce que fait Windows,
+pourquoi Slate ne le fait pas et quoi utiliser à la place.
 
 <a id="voice-typing"></a>
 
@@ -13,11 +13,11 @@ pourquoi Raye ne le fait pas et quoi utiliser à la place.
 vous dites s'écrit là où se trouve le curseur. L'accès vocal va plus
 loin et pilote tout le PC à la voix.
 
-**Pourquoi pas sur Raye :** une bonne dictée demande un gros modèle de
+**Pourquoi pas sur Slate :** une bonne dictée demande un gros modèle de
 reconnaissance vocale. Ceux qui tournent sur votre PC ne sont pas encore
 assez bons dans toutes les langues pour être livrés avec le système, et
 envoyer votre voix aux serveurs d'une entreprise n'est pas une chose que
-Raye fait dans votre dos.
+Slate fait dans votre dos.
 
 **À la place :**
 
@@ -36,8 +36,8 @@ Raye fait dans votre dos.
 règle au même endroit la couleur et les effets des claviers, souris et
 boîtiers RGB.
 
-**Pourquoi pas sur Raye :** chaque marque pilote ses lumières à sa
-façon, et Raye n'a pas de moyen commun de toutes les atteindre depuis
+**Pourquoi pas sur Slate :** chaque marque pilote ses lumières à sa
+façon, et Slate n'a pas de moyen commun de toutes les atteindre depuis
 les Paramètres.
 
 **À la place :** **OpenRGB**, dans le Store, pilote les lumières de la
@@ -52,7 +52,7 @@ fois après l'avoir installé.
 **Sous Windows :** Windows + K cherche les téléviseurs et les écrans
 compatibles Miracast et y affiche votre écran, sans câble.
 
-**Pourquoi pas sur Raye :** l'affichage sans fil ne marche pas encore
+**Pourquoi pas sur Slate :** l'affichage sans fil ne marche pas encore
 assez bien sous Linux : beaucoup de téléviseurs ne sont pas trouvés ou
 l'image coupe.
 
@@ -72,8 +72,8 @@ l'image coupe.
 piloter votre PC par Internet, une fois que vous lui avez donné un code
 court.
 
-**Pourquoi pas sur Raye :** un tel code ne marche qu'en passant par un
-service sur Internet qui met les deux ordinateurs en contact. Raye ne
+**Pourquoi pas sur Slate :** un tel code ne marche qu'en passant par un
+service sur Internet qui met les deux ordinateurs en contact. Slate ne
 fait pas tourner ce genre de service.
 
 **À la place :**
@@ -85,12 +85,12 @@ fait pas tourner ce genre de service.
   étapes.
 
 Ne laissez piloter votre PC que par quelqu'un que vous connaissez et en
-qui vous avez confiance. Microsoft, votre banque et Raye ne vous
+qui vous avez confiance. Microsoft, votre banque et Slate ne vous
 appellent jamais pour demander un accès à distance.
 
-## Autres fonctions de Windows absentes de Raye
+## Autres fonctions de Windows absentes de Slate
 
-| Sous Windows | Sur Raye |
+| Sous Windows | Sur Slate |
 |---|---|
 | Sous-titres en direct | Non disponible. Les vidéos dans Firefox ont souvent leurs propres sous-titres. |
 | Localiser mon appareil | Non disponible : cela passe par un compte Microsoft et les serveurs de Microsoft. |

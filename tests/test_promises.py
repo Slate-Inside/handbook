@@ -14,7 +14,7 @@ still a fact.
 
     python3 -I -B tests/test_promises.py
 
-Sources outside this repo are read, never written. In the full /srv/raye
+Sources outside this repo are read, never written. In the full /srv/slate
 tree every one of them must be there: a renamed or deleted source is a
 failure, not a quiet pass. A handbook cloned on its own (no sibling repo at
 all) runs the checks that need nothing else and says so on the line.
@@ -25,7 +25,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAYE = ROOT.parent
+SLATE = ROOT.parent
 
 PAGES = sorted(p for p in (ROOT / "en").glob("*.md")) + \
         sorted(p for p in (ROOT / "fr").glob("*.md"))
@@ -46,44 +46,44 @@ SOURCES = {
     NOTES_FR: "the known problems, in French",
     "installer/etc/calamares/modules/welcomeq.conf": "the free space the installer demands",
     "installer/etc/calamares/settings.conf": "which modules the installer runs",
-    "installer/usr/lib/calamares/modules/rayedisk/rayedisk_core.py": "whether partitions can be carved by hand",
-    "installer/etc/calamares/branding/raye/strings.js": "what the installer says before a dual boot",
-    "settings/po/fr/raye-settings.po": "the names of the two kinds of account, and Settings' labels",
+    "installer/usr/lib/calamares/modules/slatedisk/slatedisk_core.py": "whether partitions can be carved by hand",
+    "installer/etc/calamares/branding/slate/strings.js": "what the installer says before a dual boot",
+    "settings/po/fr/slate-settings.po": "the names of the two kinds of account, and Settings' labels",
     "theme/config/kglobalshortcutsrc": "what Ctrl+Shift+Esc opens",
-    "apps/taskmanager/src/org.raye.taskmanager.desktop": "the Task Manager's name",
-    "update/src/raye_update.py": "whether updates install while you work",
-    "update/src/raye-update-notify": "the button of the update notification",
+    "apps/taskmanager/src/org.slate.taskmanager.desktop": "the Task Manager's name",
+    "update/src/slate_update.py": "whether updates install while you work",
+    "update/src/slate-update-notify": "the button of the update notification",
     "wine/third-party/sources.txt": "what the Windows layer carries for DirectX and .NET",
-    "theme/shell/po/fr/raye_shell_start.po": "the Start menu's Update and restart",
-    "files/po/fr/raye-files.po": "the archive commands of File Explorer",
-    "settings/portal/units/raye-device-portal.socket": "the port of Device Portal",
+    "theme/shell/po/fr/slate_shell_start.po": "the Start menu's Update and restart",
+    "files/po/fr/slate-files.po": "the archive commands of File Explorer",
+    "settings/portal/units/slate-device-portal.socket": "the port of Device Portal",
     "wine/release/windows/titles/00-upstream.titles": "games their publisher keeps off this system",
-    "wine/release/windows/titles/50-raye.titles": "what Raye says about some Windows programs",
+    "wine/release/windows/titles/50-slate.titles": "what Slate says about some Windows programs",
 }
 
 # Labels a page tells the reader to click or look for, with the file that
 # shows them. A renamed button turns a page into a hunt for a word the
 # screen no longer has.
 LABELS = (
-    ("03-updates.md", "03-mises-a-jour.md", "settings/po/fr/raye-settings.po",
+    ("03-updates.md", "03-mises-a-jour.md", "settings/po/fr/slate-settings.po",
      (("Install now", "Installer maintenant"), ("Restart now", "Redémarrer maintenant"),
       ("Restart required", "Redémarrage requis"), ("Pause", "Suspendre"),
       ("Resume updates", "Reprendre les mises à jour"))),
-    ("03-updates.md", "03-mises-a-jour.md", "theme/shell/po/fr/raye_shell_start.po",
+    ("03-updates.md", "03-mises-a-jour.md", "theme/shell/po/fr/slate_shell_start.po",
      (("Update and restart", "Mettre à jour et redémarrer"),)),
-    ("02-first-steps.md", "02-premiers-pas.md", "files/po/fr/raye-files.po",
+    ("02-first-steps.md", "02-premiers-pas.md", "files/po/fr/slate-files.po",
      (("Extract all…", "Extraire tout…"), ("Extract here", "Extraire ici"),
       ("Extract to a new folder", "Extraire dans un nouveau dossier"),
       ("Compress to", "Compresser en"), ("Additional options…", "Options supplémentaires…"),
       ("Add to archive", "Ajouter à l'archive"))),
-    ("10-for-developers.md", "10-pour-les-developpeurs.md", "settings/po/fr/raye-settings.po",
+    ("10-for-developers.md", "10-pour-les-developpeurs.md", "settings/po/fr/slate-settings.po",
      (("Advanced", "Avancé"), ("For developers", "Pour les développeurs"),
       ("Developer Mode", "Mode développeur"), ("Device Portal", "Portail d'appareil"),
       ("OpenSSH server", "Serveur OpenSSH"), ("Device discovery", "Découverte d'appareil"),
       ("Sign in with a key only", "Connexion par clé uniquement"), ("Address", "Adresse"),
       ("Certificate fingerprint", "Empreinte du certificat"), ("Set", "Définir"),
       ("Pair a device", "Appairer un appareil"), ("Connection log", "Journal des connexions"))),
-    ("04-windows-programs.md", "04-programmes-windows.md", "settings/po/fr/raye-settings.po",
+    ("04-windows-programs.md", "04-programmes-windows.md", "settings/po/fr/slate-settings.po",
      (("Installed apps", "Applications installées"),)),
 )
 
@@ -98,7 +98,7 @@ MISSING = re.compile(r"not in this image|nothing supplies|pas dans cette image|r
 # Games the Windows chapter says will not run, and why it says so.
 BLOCKED = ("Roblox", "Valorant", "Fortnite")
 # A lone clone of the handbook: no sibling repo of the tree at all.
-LONE = not any((RAYE / name).is_dir() for name in ("iso", "installer", "settings"))
+LONE = not any((SLATE / name).is_dir() for name in ("iso", "installer", "settings"))
 
 # The layer that runs Windows programs is never named to a reader, in any
 # language. Settings, the dialogs and the menus say "Windows programs"; a
@@ -106,13 +106,13 @@ LONE = not any((RAYE / name).is_dir() for name in ("iso", "installer", "settings
 # uses, and that the person would then look for in vain.
 UNNAMEABLE = re.compile(r"\bwine\b", re.I)
 
-# Raye speaks Linux about rights: root, a sudo user, a standard user.
+# Slate speaks Linux about rights: root, a sudo user, a standard user.
 ADMINISTRATOR = re.compile(r"administrat|\badmin\b", re.I)
 
 MD_LINK = re.compile(r"\]\(([^)\s]+)\)")
 ANCHOR = re.compile(r'<a id="([^"]+)"></a>')
 HANDBOOK_URL = re.compile(
-    r"https://github\.com/Raye-Linux/handbook/blob/main/([A-Za-z0-9/._-]+\.md)")
+    r"https://github\.com/Slate-Inside/handbook/blob/main/([A-Za-z0-9/._-]+\.md)")
 FRAGMENT = re.compile(r'"#([A-Za-z0-9][A-Za-z0-9-]*)"')
 HEX_COLOUR = re.compile(r"^[0-9a-fA-F]{3,8}$")
 # Not worth walking: history, and what the builds leave behind.
@@ -122,7 +122,7 @@ SKIP_DIRS = {".git", "out", "build", "target", "node_modules", "__pycache__"}
 def source(rel):
     """The text of a file this repo does not own, or None on a lone clone."""
     assert rel in SOURCES, f"{rel} is read but not declared in SOURCES"
-    path = RAYE / rel
+    path = SLATE / rel
     if LONE:
         return None
     assert path.is_file(), (
@@ -172,7 +172,7 @@ def test_no_page_link_goes_nowhere():
 
 
 def test_the_windows_layer_is_never_named():
-    """Raye calls it "Windows programs" everywhere a person can see."""
+    """Slate calls it "Windows programs" everywhere a person can see."""
     bad = [f"{p.relative_to(ROOT)}:{n}"
            for p in LINKED
            for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1)
@@ -187,11 +187,11 @@ def test_rights_are_root_and_sudo():
     bad = [f"{p.relative_to(ROOT)}:{n}"
            for p in LINKED
            for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1)
-           # the pages 20 to 28 are about the Raye Team, whose "Admin" is a team role, not an account kind
+           # the pages 20 to 28 are about the Slate Team, whose "Admin" is a team role, not an account kind
            if ADMINISTRATOR.search(line) and not re.match(r"2[0-8]-", p.name)
            and not (p.name == "README.md" and re.search(r"/2[0-8]-", line))]
     assert not bad, "the handbook says administrator: " + ", ".join(bad)
-    po = source("settings/po/fr/raye-settings.po")
+    po = source("settings/po/fr/slate-settings.po")
     if po is None:
         lone("test_rights_are_root_and_sudo")
         return
@@ -269,18 +269,18 @@ def test_manual_partitioning_really_is_off():
     """The dual-boot chapter tells the reader there is no hand-carving in
     this installer. The day it is turned on, that sentence is a lie.
 
-    Since 2026-11-07 Raye writes the disk itself: the stock partition module,
+    Since 2026-11-07 Slate writes the disk itself: the stock partition module,
     the one that could be told to allow it, is out of the sequence, and the
     disk module takes only the choices the chapter lists."""
     settings = source("installer/etc/calamares/settings.conf")
-    core = source("installer/usr/lib/calamares/modules/rayedisk/rayedisk_core.py")
+    core = source("installer/usr/lib/calamares/modules/slatedisk/slatedisk_core.py")
     if settings is None or core is None:
         return lone("test_manual_partitioning_really_is_off")
     assert not re.search(r"^\s*-\s*partition\s*$", settings, re.M), (
         "settings.conf runs the partition module again, so the dual-boot "
         "chapter may be wrong about carving partitions by hand")
     modes = re.search(r"^MODES\s*=\s*\(([^)]*)\)", core, re.M)
-    assert modes, ("rayedisk_core.py no longer declares MODES, so what the "
+    assert modes, ("slatedisk_core.py no longer declares MODES, so what the "
                    "disk page can be told to do was not read")
     names = re.findall(r"\"([a-z-]+)\"", modes.group(1))
     assert names and set(names) <= {"erase", "shrink", "free", "replace", "keep"}, (
@@ -289,10 +289,10 @@ def test_manual_partitioning_really_is_off():
 
 
 def test_the_installer_really_warns_about_fast_startup():
-    """The chapter says Raye tells you itself when Windows was not shut
+    """The chapter says Slate tells you itself when Windows was not shut
     down. If that warning goes, the chapter is promising a safety net that
     is not there -- and the reader would shrink a half-open disk."""
-    text = source("installer/etc/calamares/branding/raye/strings.js")
+    text = source("installer/etc/calamares/branding/slate/strings.js")
     if text is None:
         return lone("test_the_installer_really_warns_about_fast_startup")
     found = re.findall(r"^\s*hibernated:\s*\"(.+)\",\s*$", text, re.M)
@@ -315,8 +315,8 @@ def test_the_address_to_write_to_is_the_release_one():
     for page in pages:
         assert page.is_file(), f"{page.relative_to(ROOT)} is missing"
         text = page.read_text(encoding="utf-8")
-        urls = set(re.findall(r"https://github\.com/Raye-Linux/\S*?/issues", text))
-        mails = set(re.findall(r"[a-z0-9.]+@rayelinux\.com", text))
+        urls = set(re.findall(r"https://github\.com/Slate-Inside/\S*?/issues", text))
+        mails = set(re.findall(r"[a-z0-9.]+@slateos\.invalid", text))
         assert urls, f"{page.relative_to(ROOT)} gives no issue tracker"
         assert mails, f"{page.relative_to(ROOT)} gives no e-mail address"
         for where in urls | mails:
@@ -327,13 +327,13 @@ def test_the_address_to_write_to_is_the_release_one():
 
 def test_the_links_the_system_opens_still_land_somewhere():
     """Settings opens handbook pages by URL, with an anchor: four places in
-    Raye Settings today. Renaming a page or dropping an <a id> breaks a
+    Slate Settings today. Renaming a page or dropping an <a id> breaks a
     button in the system, and nothing in the system can tell."""
     if LONE:
         return lone("test_the_links_the_system_opens_still_land_somewhere")
     seen = 0
-    for path in sorted(RAYE.rglob("*.qml")):
-        if SKIP_DIRS & set(path.relative_to(RAYE).parts):
+    for path in sorted(SLATE.rglob("*.qml")):
+        if SKIP_DIRS & set(path.relative_to(SLATE).parts):
             continue
         try:
             text = path.read_text(encoding="utf-8", errors="replace")
@@ -351,12 +351,12 @@ def test_the_links_the_system_opens_still_land_somewhere():
         for rel in sorted(targets):
             page = ROOT / rel
             assert page.is_file(), (
-                f"{path.relative_to(RAYE)} opens {rel}, which this repo does not "
+                f"{path.relative_to(SLATE)} opens {rel}, which this repo does not "
                 f"have. Settings would show a 404 to someone looking for help")
             ids = set(ANCHOR.findall(page.read_text(encoding="utf-8")))
             for fragment in sorted(fragments):
                 assert fragment in ids, (
-                    f"{path.relative_to(RAYE)} opens {rel}#{fragment}, and that "
+                    f"{path.relative_to(SLATE)} opens {rel}#{fragment}, and that "
                     f"page has no <a id=\"{fragment}\"></a>")
     assert seen, ("no QML in the tree links to the handbook any more; either the "
                   "links moved or this check stopped looking where they are")
@@ -395,12 +395,12 @@ def test_the_labels_the_pages_name_are_on_screen():
 def test_ctrl_shift_esc_opens_what_the_page_says():
     """The shortcut table names the app the key really starts."""
     keys = source("theme/config/kglobalshortcutsrc")
-    desktop = source("apps/taskmanager/src/org.raye.taskmanager.desktop")
+    desktop = source("apps/taskmanager/src/org.slate.taskmanager.desktop")
     if keys is None or desktop is None:
         return lone("test_ctrl_shift_esc_opens_what_the_page_says")
     bound = re.findall(r"^\[services\]\[([^\]]+)\]\n_launch=(.*)$", keys, re.M)
     owners = [name for name, chord in bound if "Ctrl+Shift+Esc" in chord.split("\\t")]
-    assert owners == ["org.raye.taskmanager.desktop"], (
+    assert owners == ["org.slate.taskmanager.desktop"], (
         f"Ctrl+Shift+Esc starts {owners}; the shortcut tables say Task Manager")
     names = dict(re.findall(r"^(Name|Name\[fr\])=(.+)$", desktop, re.M))
     for lang, name, row in (("en", "02-first-steps.md", f"| Ctrl + Shift + Esc | {names['Name']} |"),
@@ -430,13 +430,13 @@ def test_the_chromebook_pages_give_the_same_commands():
 
 
 def test_updates_are_said_to_install_while_you_work():
-    """Raye Update installs what needs no restart right away. A page that
+    """Slate Update installs what needs no restart right away. A page that
     says everything waits for the restart teaches the opposite."""
-    code = source("update/src/raye_update.py")
+    code = source("update/src/slate_update.py")
     if code is None:
         return lone("test_updates_are_said_to_install_while_you_work")
-    assert "raye-update-live@" in code, (
-        "Raye Update no longer installs in use; the update pages say it does")
+    assert "slate-update-live@" in code, (
+        "Slate Update no longer installs in use; the update pages say it does")
     for lang, name, said, never in (
             ("en", "03-updates.md", "while you work", "never while you work"),
             ("fr", "03-mises-a-jour.md", "pendant que vous travaillez", "jamais pendant"),
@@ -448,7 +448,7 @@ def test_updates_are_said_to_install_while_you_work():
 
 
 def test_the_device_portal_address_is_the_one_it_listens_on():
-    unit = source("settings/portal/units/raye-device-portal.socket")
+    unit = source("settings/portal/units/slate-device-portal.socket")
     if unit is None:
         return lone("test_the_device_portal_address_is_the_one_it_listens_on")
     port = re.search(r"^ListenStream=(?:.*:)?(\d+)\s*$", unit, re.M)
@@ -459,12 +459,12 @@ def test_the_device_portal_address_is_the_one_it_listens_on():
 
 
 def test_the_games_said_not_to_run_are_blocked():
-    """A game the Windows chapter calls blocked is one Raye refuses."""
+    """A game the Windows chapter calls blocked is one Slate refuses."""
     upstream = source("wine/release/windows/titles/00-upstream.titles")
-    raye = source("wine/release/windows/titles/50-raye.titles")
+    slate = source("wine/release/windows/titles/50-slate.titles")
     if upstream is None:
         return lone("test_the_games_said_not_to_run_are_blocked")
-    states = dict(re.findall(r"^name\s*=\s*(.+?)\s*\nstate\s*=\s*(\S+)", upstream + raye, re.M))
+    states = dict(re.findall(r"^name\s*=\s*(.+?)\s*\nstate\s*=\s*(\S+)", upstream + slate, re.M))
     for game in BLOCKED:
         assert states.get(game) == "blocked", f"{game} is {states.get(game)} in the titles"
         for lang, name in (("en", "04-windows-programs.md"), ("fr", "04-programmes-windows.md")):
@@ -474,14 +474,14 @@ def test_the_games_said_not_to_run_are_blocked():
 def test_the_notification_button_is_named():
     """The update notification has one button, and it is not the Start
     menu's."""
-    script = source("update/src/raye-update-notify")
+    script = source("update/src/slate-update-notify")
     if script is None:
         return lone("test_the_notification_button_is_named")
     shown = {"fr": re.search(r'fr\*\).*?now="([^"]+)"', script, re.S),
              "en": re.search(r'^\s*\*\)\s+title=.*?now="([^"]+)"', script, re.S | re.M)}
     for lang, name, where in (("en", "03-updates.md", r"in the notification"),
                               ("fr", "03-mises-a-jour.md", r"dans la notification")):
-        assert shown[lang], f"raye-update-notify no longer has a {lang} button label"
+        assert shown[lang], f"slate-update-notify no longer has a {lang} button label"
         said = re.search(rf"\*\*([^*]+)\*\* {where}", page(lang, name))
         assert said, f"{lang}/{name} does not name the notification's button"
         assert said.group(1) == shown[lang].group(1), (
@@ -507,21 +507,21 @@ def test_the_beta_page_does_not_deny_what_the_layer_carries():
                         f"Windows layer carries {component}: "
                         f"{' '.join(block.split())[:90]!r}")
 
-def test_the_tiktok_page_sends_people_to_obs_for_raye():
-    """"Go live on TikTok" rests on OBS Studio for Raye: the Store must still
+def test_the_tiktok_page_sends_people_to_obs_for_slate():
+    """"Go live on TikTok" rests on OBS Studio for Slate: the Store must still
     offer it in place of the Windows one, and both languages say so."""
     pages = [ROOT / "en" / "13-go-live-on-tiktok.md", ROOT / "fr" / "13-direct-tiktok.md"]
     for page in pages:
         text = page.read_text(encoding="utf-8")
         assert "OBS Studio" in text and "LIVE Producer" in text, page.name
         assert f"/{page.name})" in README.read_text(encoding="utf-8"), f"README does not list {page.name}"
-    data = RAYE / "store" / "data" / "windows-programs.json"
+    data = SLATE / "store" / "data" / "windows-programs.json"
     if not data.is_file():
         return
     entries = json.loads(data.read_text(encoding="utf-8"))
     entries = entries if isinstance(entries, list) else entries.get("programs", [])
     obs = [e for e in entries if e.get("profile") == "obs"]
-    assert obs and obs[0].get("native") == "com.obsproject.Studio", "the Store no longer offers OBS Studio for Raye"
+    assert obs and obs[0].get("native") == "com.obsproject.Studio", "the Store no longer offers OBS Studio for Slate"
 
 
 TEAM_PAGES = (("20-team-rules.md", "20-regles-equipe.md"), ("21-moderator-guide.md", "21-guide-moderateur.md"),
@@ -548,7 +548,7 @@ def test_team_guides_exist_in_both_languages_and_are_listed():
 
 def test_moderator_guide_names_only_commands_the_bot_has():
     """Every slash command of the moderator guide is a file of RivenBot's Moderation folder."""
-    folder = RAYE.parent / "RivenBot" / "commands" / "Moderation"
+    folder = SLATE.parent / "RivenBot" / "commands" / "Moderation"
     if not folder.is_dir():
         print("  (no RivenBot next to the handbook: command names not checked)")
         return

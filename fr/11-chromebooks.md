@@ -1,20 +1,20 @@
 # Installer sur un Chromebook
 
 Beaucoup de Chromebooks à processeur **Intel ou AMD** peuvent faire tourner
-Raye. C'est plus long que sur un PC ordinaire, et une étape ne dépend pas
-de Raye : le Chromebook a besoin d'un nouveau micrologiciel (le programme
+Slate. C'est plus long que sur un PC ordinaire, et une étape ne dépend pas
+de Slate : le Chromebook a besoin d'un nouveau micrologiciel (le programme
 qui démarre l'ordinateur), fait par un projet communautaire appelé
-**MrChromebox**. Raye ne l'écrit pas et ne peut pas en assurer le suivi ;
+**MrChromebox**. Slate ne l'écrit pas et ne peut pas en assurer le suivi ;
 cette page explique comment s'en servir et à quoi s'attendre.
 
 Les Chromebooks à processeur **ARM** (MediaTek, Qualcomm Snapdragon,
-Rockchip) ne peuvent pas faire tourner Raye, et le micrologiciel décrit
+Rockchip) ne peuvent pas faire tourner Slate, et le micrologiciel décrit
 ici n'existe pas pour eux.
 
 Cette page suit le guide de MrChromebox (docs.mrchromebox.tech) et les notes
 de la communauté sur docs.chrultrabook.com. Si les deux disent autre chose
 que cette page, ce sont eux qui ont raison : ils sont mis à jour plus
-souvent. Raye n'a pas été essayé sur tous les Chromebooks, et certains ne
+souvent. Slate n'a pas été essayé sur tous les Chromebooks, et certains ne
 l'ont jamais été.
 
 Avant tout : **si le Chromebook appartient à une école ou à une entreprise,
@@ -37,7 +37,7 @@ acheté : un même nom de carte est vendu sous plusieurs noms de modèle.
 3. Notez les deux colonnes utiles pour la suite : **RW_LEGACY** et **UEFI
    Firmware (Full ROM)**, ainsi que **WP Method**.
 
-Raye a aussi besoin de **25 Go** d'espace libre et de 3 Go de mémoire
+Slate a aussi besoin de **25 Go** d'espace libre et de 3 Go de mémoire
 (8 Go conseillés). Un Chromebook de 32 Go de stockage suffit tout juste,
 un de 16 Go non.
 
@@ -50,8 +50,8 @@ ce que vous voulez garder sur une clé USB ou dans le cloud.
 
 Il vous faut aussi :
 
-- la **clé USB de Raye**, préparée sur un autre ordinateur comme dans
-  [Installer Raye Linux](01-installer.md), étapes 1 et 2 ;
+- la **clé USB de Slate**, préparée sur un autre ordinateur comme dans
+  [Installer SlateOS](01-installer.md), étapes 1 et 2 ;
 - une deuxième clé USB pour la sauvegarde du micrologiciel du Chromebook
   (étape 5) ;
 - le chargeur, branché tout du long. MrChromebox y tient : certaines étapes
@@ -86,7 +86,7 @@ MrChromebox en propose deux sortes. Choisissez avant l'étape suivante.
 
 **UEFI Full ROM** - conseillé, quand la liste l'indique pour votre carte.
 Le Chromebook démarre alors comme un PC ordinaire : plus d'écran
-d'avertissement, Raye démarre tout seul, l'ordre de démarrage est
+d'avertissement, Slate démarre tout seul, l'ordre de démarrage est
 mémorisé, et le Secure Boot existe. Ce que ça coûte :
 
 - ChromeOS est supprimé. On peut le remettre, avec la sauvegarde de
@@ -103,14 +103,14 @@ seulement un moyen de démarrer autre chose. Il ne peut pas abîmer le
 Chromebook et ne touche pas à la protection en écriture. Ce que ça coûte :
 
 - Chaque démarrage affiche l'écran du mode développeur, et vous appuyez sur
-  **Ctrl + L** pour démarrer Raye (le script peut en faire le choix par
+  **Ctrl + L** pour démarrer Slate (le script peut en faire le choix par
   défaut, voir l'étape 6).
 - Le Chromebook ne mémorise aucun ordre de démarrage et n'a pas de Secure
-  Boot. Raye démarre quand même : il garde une copie de son chargeur de
+  Boot. Slate démarre quand même : il garde une copie de son chargeur de
   démarrage à l'endroit où un micrologiciel regarde quand il ne se souvient
   de rien.
-- L'installation de Raye ne sait pas partager le disque interne avec
-  ChromeOS. Installer Raye dessus avec **Effacer ce disque** supprime
+- L'installation de Slate ne sait pas partager le disque interne avec
+  ChromeOS. Installer Slate dessus avec **Effacer ce disque** supprime
   ChromeOS, même avec RW_LEGACY. N'utilisez pas **Installer à côté de
   Windows** sur un Chromebook : c'est fait pour Windows et n'a pas été
   essayé avec ChromeOS.
@@ -166,9 +166,9 @@ Le premier démarrage après une écriture Full ROM peut rester noir une
 minute environ : le micrologiciel teste la mémoire. Attendez 90 secondes
 avant de croire que quelque chose ne va pas.
 
-## 7. Démarrer sur la clé de Raye
+## 7. Démarrer sur la clé de Slate
 
-Branchez la clé de Raye.
+Branchez la clé de Slate.
 
 - **Full ROM :** allumez le Chromebook et appuyez sur **Échap** quand le
   logo (un lièvre) s'affiche. Choisissez **Boot Menu**, puis la clé USB.
@@ -180,21 +180,21 @@ rebranchez-la, attendez trois secondes et rouvrez le Boot Menu. Essayez un
 autre port si elle n'apparaît toujours pas. Si vous tombez sur une invite
 de texte (le shell EFI), tapez `exit` et appuyez sur Entrée.
 
-La clé de Raye affiche son menu : choisissez **Installer Raye Linux**, ou
-**Safe graphics** si l'écran reste noir. Raye démarre avec ou sans Secure
+La clé de Slate affiche son menu : choisissez **Installer SlateOS**, ou
+**Safe graphics** si l'écran reste noir. Slate démarre avec ou sans Secure
 Boot ; il n'y a rien à changer.
 
 ## 8. Installer
 
-L'installation se passe comme dans [Installer Raye Linux](01-installer.md),
+L'installation se passe comme dans [Installer SlateOS](01-installer.md),
 étape 4. Sur la page du disque, prenez le disque **interne** (souvent
 appelé eMMC, ou un disque NVMe), pas la clé USB, et choisissez **Effacer ce
 disque**.
 
-À propos de **Chiffrer Raye avec un mot de passe** : la puce de sécurité
+À propos de **Chiffrer Slate avec un mot de passe** : la puce de sécurité
 d'un Chromebook ne fait que ce dont ChromeOS a besoin, et MrChromebox
 indique qu'elle ne peut pas garder une clé de disque pour d'autres
-systèmes. Le chiffrement marche quand même ; attendez-vous à ce que Raye
+systèmes. Le chiffrement marche quand même ; attendez-vous à ce que Slate
 demande le mot de passe du disque à chaque démarrage.
 
 Quand l'installation est finie, redémarrez et retirez la clé.
@@ -202,7 +202,7 @@ Quand l'installation est finie, redémarrez et retirez la clé.
 <a id="keyboard"></a>
 ## 9. Le clavier
 
-Raye voit qu'il tourne sur un Chromebook et règle la rangée du haut pour
+Slate voit qu'il tourne sur un Chromebook et règle la rangée du haut pour
 qu'elle fasse ce que montrent ses icônes :
 
 | Touche | Ce qu'elle fait |
@@ -219,24 +219,24 @@ qu'elle fasse ce que montrent ses icônes :
 | **Ctrl + Alt + Retour arrière** | Ctrl + Alt + Suppr |
 | **Alt + luminosité** | rétroéclairage du clavier, s'il y en a un |
 
-Les Chromebooks récents n'ont pas tous la même rangée du haut. Raye lit son
+Les Chromebooks récents n'ont pas tous la même rangée du haut. Slate lit son
 ordre dans le micrologiciel, donc Rechercher + la première touche donne
-toujours F1. Si vous avez déjà réglé vos touches vous-même avec keyd, Raye
+toujours F1. Si vous avez déjà réglé vos touches vous-même avec keyd, Slate
 ne touche pas à vos réglages.
 
 <a id="sound"></a>
 ## 10. Le son
 
 Sur beaucoup de Chromebooks, les haut-parleurs ou le micro ne marchent pas
-juste après l'installation. Ce n'est pas un défaut de Raye : les puces son
-des Chromebooks ont besoin de réglages que seul ChromeOS contient. Raye
+juste après l'installation. Ce n'est pas un défaut de Slate : les puces son
+des Chromebooks ont besoin de réglages que seul ChromeOS contient. Slate
 affiche une notification la première fois qu'il ne trouve aucune sortie
 son.
 
 Un script de la communauté, **chromebook-linux-audio**, répare la plupart
 des modèles. Il écrit dans les réglages son du système : utilisez-le en le
-sachant, et seulement sur votre Raye installé (pas depuis la clé). Il n'a
-pas été essayé sur Raye. Ouvrez un terminal (Konsole) et tapez, une ligne
+sachant, et seulement sur votre Slate installé (pas depuis la clé). Il n'a
+pas été essayé sur Slate. Ouvrez un terminal (Konsole) et tapez, une ligne
 après l'autre :
 
     sudo apt install git
@@ -264,7 +264,7 @@ moment où ces lignes sont écrites :
 | Comet Lake | le lecteur d'empreintes ne marche pas ; certains se réveillent écran rabattu |
 | Tiger Lake, Alder Lake | l'USB-C peut ne pas marcher (réparation plus bas) ; pas de lecteur d'empreintes |
 | Alder Lake-N | le son peut ne pas marcher |
-| AMD Stoney Ridge | le son demande un noyau récent ; celui de Raye l'est assez |
+| AMD Stoney Ridge | le son demande un noyau récent ; celui de Slate l'est assez |
 | AMD Picasso | il faut ajouter `iommu=pt` à la ligne de démarrage du noyau (plus bas) |
 | AMD Cezanne | les haut-parleurs ne marchent pas encore |
 | tous | les lecteurs d'empreintes ne marchent pas |
@@ -288,7 +288,7 @@ moment où ces lignes sont écrites :
   démarrez le Chromebook avec **Échap + Actualiser + Marche** et branchez la
   clé quand l'écran le demande.
 - **Avec Full ROM :** remettez d'abord le micrologiciel d'origine. Démarrez
-  Raye, ouvrez un terminal et lancez le même script qu'à l'étape 6.
+  Slate, ouvrez un terminal et lancez le même script qu'à l'étape 6.
   Choisissez **Restore Stock Firmware**, puis la sauvegarde USB faite à
   l'étape 5. Préparez ensuite la clé de récupération comme ci-dessus.
 
@@ -301,12 +301,12 @@ gardez la sauvegarde et lisez leur page avant de commencer.
 
 - **Écran noir après l'écriture :** attendez 90 secondes. Puis maintenez
   Marche 10 secondes et rallumez.
-- **Un menu en texte ou un écran noir au lieu du menu de Raye** juste après
+- **Un menu en texte ou un écran noir au lieu du menu de Slate** juste après
   une écriture Full ROM : l'ancien chargeur de ChromeOS est encore sur le
   disque. Éteignez et rallumez le Chromebook, et appuyez sur **Échap** au
   logo.
 - **Le micrologiciel lui-même est cassé :** le guide de MrChromebox explique
-  comment le récupérer avec un câble SuzyQ ou un programmateur. Raye ne peut
+  comment le récupérer avec un câble SuzyQ ou un programmateur. Slate ne peut
   pas aider pour cette partie.
-- Demandez sur le Discord de Raye Linux, dans #help. Donnez le **nom de
+- Demandez sur le Discord de SlateOS, dans #help. Donnez le **nom de
   carte** (étape 1), le micrologiciel choisi et une photo de l'écran.

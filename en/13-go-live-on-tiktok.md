@@ -1,17 +1,17 @@
-# Go live on TikTok from Raye
+# Go live on TikTok from Slate
 
-The sure way is **OBS Studio for Raye**: it captures your screen, your games,
+The sure way is **OBS Studio for Slate**: it captures your screen, your games,
 your camera and your microphone, and sends them to TikTok. TikTok's own app,
-TikTok LIVE Studio, installs on Raye but is not ready yet (see the end of this
+TikTok LIVE Studio, installs on Slate but is not ready yet (see the end of this
 page).
 
 ## What you need
 
 - A TikTok account that is allowed to go live from a computer. TikTok decides
-  this, not Raye. Accounts that can do it find **LIVE Producer** on TikTok's
+  this, not Slate. Accounts that can do it find **LIVE Producer** on TikTok's
   website: it gives a **Server URL** and a **Stream key** for each live.
 - **OBS Studio** from the Store (Start → Store, search "OBS"). If you
-  double-click the Windows installer of OBS instead, Raye offers this version
+  double-click the Windows installer of OBS instead, Slate offers this version
   first: take it.
 
 ## Set it up once
@@ -21,7 +21,7 @@ page).
 2. TikTok is vertical: in **Settings → Video**, set both the base and output
    resolution to **1080x1920** (or 720x1280 on a modest PC).
 3. In **Sources**, press **+** and add what you want to show:
-   - **Screen Capture (PipeWire)** for a screen or a window. Raye asks which
+   - **Screen Capture (PipeWire)** for a screen or a window. Slate asks which
      one to share; tick "Allow restoring" to skip the question next time.
    - **Video Capture Device (PipeWire)** for your camera.
    - Your microphone and the PC's sound are already in the **Audio Mixer**.
@@ -42,16 +42,16 @@ account until it changes.
 ## If something goes wrong
 
 - **Black capture**: remove the source and add it again, and pick the screen
-  or window in Raye's question.
+  or window in Slate's question.
 - **Choppy stream**: in **Settings → Output**, lower the video bitrate (for
   example 3000 Kbps), or the resolution to 720x1280.
 - **No sound from the PC or the microphone**: check the **Audio Mixer** in
-  OBS and Raye's sound settings.
+  OBS and Slate's sound settings.
 
 ## TikTok LIVE Studio (TikTok's app)
 
 It downloads from TikTok's page and installs with a double-click, like any
-Windows program. In Raye's tests so far, on a machine without a graphics
+Windows program. In Slate's tests so far, on a machine without a graphics
 card, it stays on its start screen ("Preparing your studio…") and does not
 reach its sign-in window. Until that is fixed, use OBS Studio as above. If it
 works on your PC, tell us: see [Reporting a problem](06-report-a-bug.md).

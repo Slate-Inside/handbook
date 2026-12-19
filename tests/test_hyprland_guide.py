@@ -9,7 +9,7 @@ implements them, and both languages must carry the same examples.
 
     python3 -I -B tests/test_hyprland_guide.py
 
-RAYE_SRC points at another checkout of the tree (default: the parent of
+SLATE_SRC points at another checkout of the tree (default: the parent of
 this repo). Without Hyprland on PATH the parse check says so and is not run.
 """
 import os
@@ -22,7 +22,7 @@ import tempfile
 import textwrap
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC = pathlib.Path(os.environ.get("RAYE_SRC", ROOT.parent))
+SRC = pathlib.Path(os.environ.get("SLATE_SRC", ROOT.parent))
 PAGES = {"en": ROOT / "en" / "12-hyprland.md", "fr": ROOT / "fr" / "12-hyprland.md"}
 LONE = not (SRC / "theme" / "hyprland").is_dir()
 
@@ -57,8 +57,8 @@ def test_every_example_parses_in_hyprland():
     with tempfile.TemporaryDirectory() as runtime:
         os.chmod(runtime, 0o700)
         conf = pathlib.Path(runtime) / "guide.conf"
-        # the curve the animation example names is Raye's, defined in its file
-        conf.write_text("bezier = rayeIn, 0, 0, 0, 1\n" + "\n".join(lines) + "\n")
+        # the curve the animation example names is Slate's, defined in its file
+        conf.write_text("bezier = slateIn, 0, 0, 0, 1\n" + "\n".join(lines) + "\n")
         args = [hyprland, "--verify-config", "-c", str(conf)]
         if os.geteuid() == 0:
             args.insert(1, "--i-am-really-stupid")
@@ -89,16 +89,16 @@ def test_the_commands_named_exist():
     if LONE:
         print("-- commands_named: handbook cloned on its own, nothing to compare")
         return
-    tool = (SRC / "theme/hyprland/tools/raye-hyprland-config").read_text()
+    tool = (SRC / "theme/hyprland/tools/slate-hyprland-config").read_text()
     for page in PAGES.values():
         text = page.read_text(encoding="utf-8")
-        for sub in re.findall(r"raye-hyprland-config (dots \w+|open|reload|reset)", text):
+        for sub in re.findall(r"slate-hyprland-config (dots \w+|open|reload|reset)", text):
             word = sub.split()[-1]
             assert re.search(rf"\b{word}\)|\b{word}\b\s*\)|\b{word}\)", tool) or f"{word})" in tool, \
                 f"{page.name} names `{sub}`, the tool has no such command"
     conf = (SRC / "theme/hyprland/config/hyprland.conf").read_text()
-    assert "bind = SUPER, M," in conf, "the guide shows `unbind = SUPER, M`: Raye no longer binds it"
-    session = (SRC / "theme/hyprland/session/raye-hyprland-session").read_text()
+    assert "bind = SUPER, M," in conf, "the guide shows `unbind = SUPER, M`: Slate no longer binds it"
+    session = (SRC / "theme/hyprland/session/slate-hyprland-session").read_text()
     for name in ("user.conf", "keyboard.conf", "monitors.conf", "hyprlock.conf"):
         assert name in session, f"the session no longer writes {name}"
 
@@ -107,7 +107,7 @@ def test_the_settings_buttons_are_named_as_on_screen():
     if LONE:
         print("-- settings_buttons: handbook cloned on its own, nothing to compare")
         return
-    po = (SRC / "settings/po/fr/raye-settings.po").read_text(encoding="utf-8")
+    po = (SRC / "settings/po/fr/slate-settings.po").read_text(encoding="utf-8")
     for en, fr in (("Open my Hyprland settings", "Ouvrir mes réglages Hyprland"),
                    ("Hyprland guide", "Guide Hyprland")):
         assert re.search(rf'^msgid "{en}"\nmsgstr "{fr}"$', po, re.M), f"Settings has no {en!r}/{fr!r}"

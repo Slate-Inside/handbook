@@ -5,18 +5,18 @@ Windows. Rien à installer avant, aucune question.
 
 - Chaque programme a **son propre espace** : un programme qui se comporte
   mal ne peut pas abîmer les autres.
-- Deux minutes après votre première connexion, Raye prépare cet espace en
-  arrière-plan : les couleurs de Raye, Inter à la place de Segoe UI,
+- Deux minutes après votre première connexion, Slate prépare cet espace en
+  arrière-plan : les couleurs de Slate, Inter à la place de Segoe UI,
   l'échelle de l'affichage, et vos propres dossiers Documents, Images,
   Musique, Vidéos et Téléchargements. Le raccourci qu'un programme pose
-  sur le bureau atterrit dans l'espace, pas sur votre bureau : Raye lui
+  sur le bureau atterrit dans l'espace, pas sur votre bureau : Slate lui
   fabrique son propre lanceur. Ensuite, un programme s'ouvre en une
   seconde ou deux.
 - Un programme installé a son entrée dans Démarrer, et se désinstalle
   depuis **Paramètres → Applications → Applications installées**, comme
   n'importe quelle application.
-- Quand un programme existe aussi pour Raye (Steam, Discord, OBS
-  Studio…), Raye vous propose d'abord cette version : elle s'intègre mieux.
+- Quand un programme existe aussi pour Slate (Steam, Discord, OBS
+  Studio…), Slate vous propose d'abord cette version : elle s'intègre mieux.
 - Les polices et les bibliothèques Visual C++ de Microsoft sont
   téléchargées en arrière-plan dès que le PC est en ligne ; avant cela,
   certains textes s'affichent dans une autre police. Voir
@@ -34,10 +34,10 @@ plein écran avec son son.
 - Les jeux protégés par un anti-triche qui refuse ce système : Roblox,
   Fortnite, Valorant, plusieurs Battlefield, Call of Duty: Black Ops 7…
   C'est à leur éditeur d'autoriser Linux. Quand vous double-cliquez sur
-  l'installateur de Roblox, Raye le dit et n'installe rien. Raye ne
+  l'installateur de Roblox, Slate le dit et n'installe rien. Slate ne
   contourne jamais un anti-triche : cela ferait bannir votre compte.
 - Le lanceur Windows de Minecraft et l'édition Bedrock exigent le
-  Microsoft Store. Raye le dit et ouvre plutôt dans le Store le lanceur de
+  Microsoft Store. Slate le dit et ouvre plutôt dans le Store le lanceur de
   Minecraft Java Edition.
 
 **Ne fonctionne pas encore :** Roblox Studio s'installe et ouvre sa page

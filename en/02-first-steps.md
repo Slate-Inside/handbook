@@ -2,7 +2,7 @@
 
 ## The desktop
 
-The bottom bar works like the one you know: the button with the Raye eye
+The bottom bar works like the one you know: the button with the SlateOS logo
 opens the Start menu, open apps sit in the middle, the clock, network and
 sound on the right.
 
@@ -37,6 +37,6 @@ instead.
 ## Updates
 
 Most updates install by themselves, while you work. The ones that need a
-restart wait for one, and say so. Before each update Raye keeps a copy of
+restart wait for one, and say so. Before each update Slate keeps a copy of
 the system: if an update causes trouble, it can be rolled back. See
 [Updates](03-updates.md).

@@ -1,4 +1,4 @@
-# Installer Raye Linux
+# Installer SlateOS
 
 ## Ce qu'il vous faut
 
@@ -13,8 +13,8 @@
 
 ## 1. Télécharger l'image
 
-Téléchargez l'image de Raye (le fichier `.iso`, environ 2,9 Go) sur
-rayelinux.com. Pour être sûr que le téléchargement est complet, sa taille
+Téléchargez l'image de Slate (le fichier `.iso`, environ 2,9 Go) sur
+slateos.invalid. Pour être sûr que le téléchargement est complet, sa taille
 doit correspondre à celle de la page de téléchargement, et son SHA-256 à
 celui qui y est indiqué.
 
@@ -52,40 +52,40 @@ dès qu'il s'allume. La touche dépend de la marque : F12 (Dell, Lenovo, Acer),
 F9 (HP, puis choisissez le périphérique USB), F8 (ASUS), F11 (MSI) ou Échap.
 Choisissez la clé USB, l'entrée UEFI s'il y en a deux.
 
-Raye démarre avec le Secure Boot activé, vous n'avez rien à changer dans les
+Slate démarre avec le Secure Boot activé, vous n'avez rien à changer dans les
 réglages de l'ordinateur.
 
-La clé affiche un menu : **Install Raye Linux** (anglais), **Installer Raye
-Linux** (français) et **Safe graphics**. Essayer Raye sans l'installer n'est
+La clé affiche un menu : **Install SlateOS** (anglais), **Installer Slate
+Linux** (français) et **Safe graphics**. Essayer Slate sans l'installer n'est
 pas encore possible : ça arrive dans une prochaine mise à jour.
 
 ## 4. Les étapes de l'installation
 
 1. **Région** : votre langue et votre clavier.
 2. **Réseau** : si l'ordinateur n'est pas branché par câble, choisissez votre
-   Wi-Fi. Raye s'en sert pour régler l'heure et le fuseau tout seul.
-3. **Disque** : choisissez le disque, puis comment Raye l'utilise.
-   - **Installer à côté de Windows** : Raye prend une partie de l'espace
+   Wi-Fi. Slate s'en sert pour régler l'heure et le fuseau tout seul.
+3. **Disque** : choisissez le disque, puis comment Slate l'utilise.
+   - **Installer à côté de Windows** : Slate prend une partie de l'espace
      libre et garde Windows. À chaque démarrage, vous choisissez lequel.
-   - **Effacer ce disque** : Raye est seul sur ce disque. Tout ce qu'il
+   - **Effacer ce disque** : Slate est seul sur ce disque. Tout ce qu'il
      contient est supprimé.
-   - **Chiffrer Raye avec un mot de passe** protège vos fichiers si
+   - **Chiffrer Slate avec un mot de passe** protège vos fichiers si
      l'ordinateur est volé.
    Lisez le résumé en bas : il montre ce que chaque système obtiendra.
 4. **Compte** : votre nom, un identifiant et un mot de passe. Vous pouvez
-   aussi vous connecter à un compte Raye (facultatif) pour synchroniser vos
+   aussi vous connecter à un compte Slate (facultatif) pour synchroniser vos
    réglages.
 5. **Confidentialité** : vos choix, tous désactivés par défaut.
 6. **Installation** : une dizaine de minutes.
 
 À la fin, redémarrez et retirez la clé quand l'écran vous le demande.
-L'ordinateur démarre alors sur Raye.
+L'ordinateur démarre alors sur Slate.
 
 ## En cas de problème
 
 - **Écran noir** au démarrage de la clé : choisissez **Safe graphics** dans
   son menu. Si l'écran devient noir après l'installation : à l'allumage,
-  appuyez sur Échap jusqu'au menu Raye, choisissez **Raye Linux (safe
+  appuyez sur Échap jusqu'au menu Slate, choisissez **SlateOS (safe
   graphics)** s'il est là, ou appuyez sur `e`, ajoutez `nomodeset` après
   `quiet splash` et appuyez sur F10. Certaines cartes graphiques AMD plus
   anciennes sont concernées ; un correctif arrive.
@@ -94,5 +94,5 @@ L'ordinateur démarre alors sur Raye.
 - **La clé n'apparaît pas dans le menu de démarrage** : réécrivez-la en mode
   DD, essayez un autre port USB, et vérifiez que l'ordinateur démarre en
   mode UEFI.
-- Toujours bloqué ? Demandez sur le Discord de Raye Linux, dans #help, avec
+- Toujours bloqué ? Demandez sur le Discord de SlateOS, dans #help, avec
   le modèle de votre ordinateur et une photo de l'écran.

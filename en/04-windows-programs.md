@@ -5,16 +5,16 @@ Nothing to install first, no questions.
 
 - Each program gets **its own space**, so one that misbehaves cannot
   break the others.
-- A couple of minutes after your first login, Raye prepares that space in
-  the background: Raye's colors, Inter in place of Segoe UI, the display
+- A couple of minutes after your first login, Slate prepares that space in
+  the background: Slate's colors, Inter in place of Segoe UI, the display
   scale, and your own Documents, Pictures, Music, Videos and Downloads. A
   program's desktop shortcut lands inside the space, not on your desktop:
-  Raye makes its own launcher for it. From then on a program opens in a
+  Slate makes its own launcher for it. From then on a program opens in a
   second or two.
 - An installed program gets its entry in Start, and you remove it from
   **Settings → Apps → Installed apps**, like any other app.
-- When a program also exists for Raye (Steam, Discord, OBS Studio...),
-  Raye offers that version first: it fits in better.
+- When a program also exists for Slate (Steam, Discord, OBS Studio...),
+  Slate offers that version first: it fits in better.
 - Microsoft's fonts and Visual C++ runtimes are fetched in the background
   once the PC is online; until then some text comes out in another
   typeface. See [What this beta still gets wrong](07-this-beta.md).
@@ -30,10 +30,10 @@ game, Chocolate Doom, runs full screen with its sound.
 - Games protected by an anti-cheat that refuses this system: Roblox,
   Fortnite, Valorant, several Battlefield games, Call of Duty: Black Ops
   7... Their publisher has to allow Linux. When you double-click the
-  Roblox installer, Raye says so and installs nothing. Raye never works around an
+  Roblox installer, Slate says so and installs nothing. Slate never works around an
   anti-cheat: it would get your account banned.
 - Minecraft's Windows launcher and Bedrock Edition need the Microsoft
-  Store. Raye says so and opens the Minecraft Java Edition launcher in
+  Store. Slate says so and opens the Minecraft Java Edition launcher in
   the Store instead.
 
 **Does not work yet:** Roblox Studio installs and opens its sign-in page,

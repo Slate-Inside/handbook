@@ -1,13 +1,13 @@
 # Installing next to Windows
 
-Raye can take part of the disk and leave Windows where it is. The one
-thing that goes wrong, goes wrong before you ever start Raye.
+Slate can take part of the disk and leave Windows where it is. The one
+thing that goes wrong, goes wrong before you ever start Slate.
 
 ## First, in Windows: shut it down for real
 
 Windows ships with **Fast Startup** on. With it, "Shut down" does not shut
 down: it saves the running system to the disk and stops. The disk is left
-half-open, and the tool that makes room for Raye **refuses to touch a disk
+half-open, and the tool that makes room for Slate **refuses to touch a disk
 in that state**. That refusal is on purpose. Forcing a resize onto a
 half-open Windows is how people lose files.
 
@@ -16,7 +16,7 @@ buttons do**, untick **Turn on fast startup**, then shut the computer
 down. Hibernation leaves the same trace, so do not come back from
 hibernation either.
 
-Raye checks this itself. If Windows was not shut down properly, the very
+Slate checks this itself. If Windows was not shut down properly, the very
 first screen of setup says so, before anything is written.
 
 The same screen warns about two other things:
@@ -24,47 +24,47 @@ The same screen warns about two other things:
 - **BitLocker.** Start Windows, open **Manage BitLocker**, choose
   **Suspend protection**, then come back - and keep your BitLocker
   recovery key at hand.
-- **Another Linux on the same disk.** Raye would replace the way it
+- **Another Linux on the same disk.** Slate would replace the way it
   starts. Erase the disk on purpose, or pick a different one.
 
 ## Room
 
 At least **25 GB** free: setup refuses to go on below that. It is the
-floor, not a comfortable figure - how much Raye itself ends up using has
+floor, not a comfortable figure - how much Slate itself ends up using has
 not been measured.
 
 ## The disk page
 
 The choices it offers:
 
-- **Erase disk** - Raye alone. Already selected, so do not leave it by
+- **Erase disk** - Slate alone. Already selected, so do not leave it by
   accident.
-- **Install alongside** - the one you want. Raye shrinks a partition to
+- **Install alongside** - the one you want. Slate shrinks a partition to
   make room. Pick the Windows partition, then drag the bar at the bottom
-  to decide how much Windows keeps and how much Raye gets.
-- **Replace a partition** - puts Raye in place of one partition and
+  to decide how much Windows keeps and how much Slate gets.
+- **Replace a partition** - puts Slate in place of one partition and
   deletes what was on it.
-- **Replace and keep my files** - puts Raye in place of the other
+- **Replace and keep my files** - puts Slate in place of the other
   system and brings its Desktop, Documents, Downloads, Music, Pictures and
   Videos into your new account. Every file is copied and checked first: if
   a single one fails, the other system is not deleted.
 
 You cannot carve partitions by hand here: this installer does not offer
-it. If the layout you need is not one of those, it is not a Raye
+it. If the layout you need is not one of those, it is not a Slate
 thing to do yet.
 
-Raye uses the EFI partition Windows already made rather than adding one.
+Slate uses the EFI partition Windows already made rather than adding one.
 Shrinking, though, does rewrite the size of the Windows partition - which
 is the whole reason Windows has to have been shut down properly first.
 
 ## Afterwards
 
 With two systems on the computer, a menu shows for **three seconds** at
-every start, with Raye and Windows in it. Pick one, or wait and Raye
-starts. With Raye alone that menu stays hidden, which is why you may
+every start, with Slate and Windows in it. Pick one, or wait and Slate
+starts. With Slate alone that menu stays hidden, which is why you may
 never have seen it.
 
-From inside Raye, **Restart to Windows** in the Start menu restarts
+From inside Slate, **Restart to Windows** in the Start menu restarts
 straight into Windows, that once, without the menu.
 
 For the disk password and the recovery key, see

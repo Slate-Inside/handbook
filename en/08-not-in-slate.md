@@ -1,8 +1,8 @@
-# What Raye does not do (yet)
+# What Slate does not do (yet)
 
-A few Windows features have no match in Raye. Rather than a button that
-does nothing, Settings says **Not available on Raye** and links here.
-Each part below says what Windows does, why Raye does not, and what to
+A few Windows features have no match in Slate. Rather than a button that
+does nothing, Settings says **Not available on Slate** and links here.
+Each part below says what Windows does, why Slate does not, and what to
 use instead.
 
 <a id="voice-typing"></a>
@@ -13,10 +13,10 @@ use instead.
 typed wherever the cursor is. Voice access goes further and controls
 the whole PC by voice.
 
-**Why not on Raye:** good dictation needs a large speech model. The
+**Why not on Slate:** good dictation needs a large speech model. The
 ones that run on your own PC are not yet good enough in every language
 to come with the system, and sending your voice to a company's servers
-is not something Raye does behind your back.
+is not something Slate does behind your back.
 
 **Instead:**
 
@@ -33,7 +33,7 @@ is not something Raye does behind your back.
 **On Windows:** Settings → Personalization → Dynamic lighting sets the
 color and effects of RGB keyboards, mice and PC cases from one place.
 
-**Why not on Raye:** each brand drives its lights its own way, and Raye
+**Why not on Slate:** each brand drives its lights its own way, and Slate
 has no common way to reach all of them from Settings.
 
 **Instead:** **OpenRGB**, in the Store, controls the lights of most
@@ -47,7 +47,7 @@ find your devices, restart the PC once after installing it.
 **On Windows:** Windows + K looks for TVs and screens that accept
 Miracast and shows your screen on them without a cable.
 
-**Why not on Raye:** wireless display support on Linux does not work
+**Why not on Slate:** wireless display support on Linux does not work
 well enough yet: many TVs are not found or the picture drops.
 
 **Instead:**
@@ -64,8 +64,8 @@ well enough yet: many TVs are not found or the picture drops.
 **On Windows:** Quick Assist lets a friend see and control your PC over
 the internet after you give them a short code.
 
-**Why not on Raye:** a code like that only works through a service on
-the internet that puts the two computers in touch. Raye does not run
+**Why not on Slate:** a code like that only works through a service on
+the internet that puts the two computers in touch. Slate does not run
 such a service.
 
 **Instead:**
@@ -76,11 +76,11 @@ such a service.
   from the Store, such as **RustDesk**, and follow its steps.
 
 Only let someone you know and trust control your PC. Microsoft, your
-bank and Raye never call you to ask for remote access.
+bank and Slate never call you to ask for remote access.
 
-## Other Windows features not in Raye
+## Other Windows features not in Slate
 
-| On Windows | On Raye |
+| On Windows | On Slate |
 |---|---|
 | Live captions | Not available. Videos in Firefox often have captions of their own. |
 | Find my device | Not available: it works through a Microsoft account and Microsoft's servers. |

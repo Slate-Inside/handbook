@@ -1,18 +1,18 @@
-# Passer en direct sur TikTok depuis Raye
+# Passer en direct sur TikTok depuis Slate
 
-Le moyen sûr, c'est **OBS Studio pour Raye** : il capture votre écran, vos
+Le moyen sûr, c'est **OBS Studio pour Slate** : il capture votre écran, vos
 jeux, votre caméra et votre micro, et les envoie à TikTok. L'app de TikTok,
-TikTok LIVE Studio, s'installe sur Raye mais n'est pas encore prête (voir la
+TikTok LIVE Studio, s'installe sur Slate mais n'est pas encore prête (voir la
 fin de cette page).
 
 ## Ce qu'il faut
 
 - Un compte TikTok autorisé à passer en direct depuis un ordinateur. C'est
-  TikTok qui en décide, pas Raye. Les comptes qui le peuvent trouvent
+  TikTok qui en décide, pas Slate. Les comptes qui le peuvent trouvent
   **LIVE Producer** sur le site de TikTok : il donne une **URL du serveur** et
   une **clé de stream** pour chaque direct.
 - **OBS Studio** depuis le Store (Démarrer → Store, cherchez « OBS »). Si vous
-  double-cliquez plutôt sur l'installateur Windows d'OBS, Raye vous propose
+  double-cliquez plutôt sur l'installateur Windows d'OBS, Slate vous propose
   d'abord cette version : prenez-la.
 
 ## À régler une seule fois
@@ -22,7 +22,7 @@ fin de cette page).
 2. TikTok est vertical : dans **Paramètres → Vidéo**, mettez la résolution de
    base et de sortie à **1080x1920** (ou 720x1280 sur un PC modeste).
 3. Dans **Sources**, appuyez sur **+** et ajoutez ce que vous voulez montrer :
-   - **Capture d'écran (PipeWire)** pour un écran ou une fenêtre. Raye demande
+   - **Capture d'écran (PipeWire)** pour un écran ou une fenêtre. Slate demande
      lequel partager ; cochez « Autoriser la restauration » pour ne plus avoir
      la question.
    - **Périphérique de capture vidéo (PipeWire)** pour votre caméra.
@@ -45,16 +45,16 @@ diffuser sur votre compte tant qu'elle ne change pas.
 ## En cas de problème
 
 - **Capture noire** : retirez la source, ajoutez-la de nouveau, et choisissez
-  l'écran ou la fenêtre dans la question de Raye.
+  l'écran ou la fenêtre dans la question de Slate.
 - **Direct saccadé** : dans **Paramètres → Sortie**, baissez le débit vidéo
   (par exemple 3000 Kbps), ou la résolution à 720x1280.
 - **Pas de son du PC ou du micro** : vérifiez le **Mélangeur audio** d'OBS et
-  les réglages du son de Raye.
+  les réglages du son de Slate.
 
 ## TikTok LIVE Studio (l'app de TikTok)
 
 Elle se télécharge depuis la page de TikTok et s'installe d'un double-clic,
-comme tout programme Windows. Dans les essais de Raye jusqu'ici, sur une
+comme tout programme Windows. Dans les essais de Slate jusqu'ici, sur une
 machine sans carte graphique, elle reste sur son écran de démarrage
 (« Preparing your studio… ») et n'atteint pas sa fenêtre de connexion. En
 attendant un correctif, utilisez OBS Studio comme ci-dessus. Si elle marche

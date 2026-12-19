@@ -9,14 +9,14 @@ rapide que de le signaler.
 **Les anciennes cartes AMD peuvent démarrer en basse résolution.** Certaines
 cartes des séries RX 400 et 500 affichent une basse résolution avec peu
 d'images par seconde sur certains PC. Quand le bureau ne s'affiche pas deux
-fois de suite, Raye passe tout seul à un mode d'affichage plus simple, ce qui
+fois de suite, Slate passe tout seul à un mode d'affichage plus simple, ce qui
 aide certaines cartes mais pas toutes. Si cela vous arrive, dites-le dans
 #bugs sur Discord : l'équipe y travaille encore.
 
 <a id="known-2"></a>
-**Pas de noyau Raye avec le pilote NVIDIA.** Les modules précompilés de
+**Pas de noyau Slate avec le pilote NVIDIA.** Les modules précompilés de
 NVIDIA ne se chargent qu'avec le noyau standard : Paramètres ne propose donc
-pas le noyau Raye sur un PC qui les utilise, et dit pourquoi.
+pas le noyau Slate sur un PC qui les utilise, et dit pourquoi.
 
 <a id="known-3"></a>
 **L'appli Carte graphique est nouvelle.** Sa courbe de ventilateur et sa
@@ -27,8 +27,8 @@ la carte comme elle était.
 <a id="known-4"></a>
 **Tous les programmes Windows ne fonctionnent pas.** Les applis faites
 uniquement pour le Microsoft Store ne peuvent pas fonctionner du tout. Les
-programmes qui existent aussi pour Raye (Discord, Steam) s'installent mieux
-depuis le Raye Store.
+programmes qui existent aussi pour Slate (Discord, Steam) s'installent mieux
+depuis le Slate Store.
 
 <a id="known-5"></a>
 **Les alarmes ne sonnent que lorsque le PC est allumé.** Horloge ne peut pas

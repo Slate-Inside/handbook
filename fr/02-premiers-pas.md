@@ -3,7 +3,7 @@
 ## Le bureau
 
 La barre du bas fonctionne comme celle que vous connaissez : le bouton
-avec l'œil Raye ouvre le menu Démarrer, vos applications ouvertes sont au
+avec l'œil Slate ouvre le menu Démarrer, vos applications ouvertes sont au
 milieu, l'heure, le réseau et le son à droite.
 
 ## Les raccourcis
@@ -40,6 +40,6 @@ Les fichiers RAR s'ouvrent mais ne peuvent pas être créés, le format
 
 La plupart des mises à jour s'installent toutes seules, pendant que vous
 travaillez. Celles qui demandent un redémarrage l'attendent, et le
-disent. Avant chaque mise à jour, Raye garde une copie du système : si
+disent. Avant chaque mise à jour, Slate garde une copie du système : si
 une mise à jour pose problème, on peut revenir en arrière. Voir
 [Les mises à jour](03-mises-a-jour.md).

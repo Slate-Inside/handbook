@@ -14,8 +14,8 @@ carte indique ce que vous faites.
    pouvez : SVG pour les icônes et les logos, PNG pour les captures d'écran,
    texte brut ou Markdown pour les textes, un lien pour les vidéos. Gardez le
    fichier source.
-3. **Respectez le style de Raye** : les icônes suivent le thème de couleurs,
-   l'accent violet (#7B3CFF) est la signature, et les petites icônes restent
+3. **Respectez le style de Slate** : les icônes suivent le thème de couleurs,
+   l'accent gris ardoise (#666B77) est la signature, et les petites icônes restent
    lisibles en 16 px. Regardez les applications existantes avant de commencer.
 4. **Travail honnête uniquement** : rien repris des illustrations d'une autre
    distribution, rien que vous n'avez le droit de partager. Indiquez d'où vient

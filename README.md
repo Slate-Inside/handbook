@@ -1,29 +1,31 @@
-# The Raye Linux Handbook
+# The SlateOS Handbook
 
-How to install, use and fix Raye Linux, written for people coming from
+> **SlateOS is a fork of [Raye Linux](https://github.com/Raye-Linux) 2.0.** This repository comes from [Raye-Linux/handbook](https://github.com/Raye-Linux/handbook), renamed and restyled for SlateOS (grey accent, SlateOS logo). Raye Linux's copyright notices and licences are kept as they were; SlateOS's own changes are under the same licences.
+
+How to install, use and fix SlateOS, written for people coming from
 Windows. Short pages, plain words, no terminal unless there is really no
 other way.
 
-This handbook is the one for **Raye Linux 1.0** - the release in `VERSION`,
+This handbook is the one for **SlateOS 1.0** - the release in `VERSION`,
 which mirrors `iso/VERSION`. Nothing else here repeats the number.
 
-Ce manuel est celui de **Raye Linux 1.0**.
+Ce manuel est celui de **SlateOS 1.0**.
 
 | | Français | English |
 |---|---|---|
-| Installing | [Installer Raye Linux](fr/01-installer.md) | [Installing Raye Linux](en/01-installing.md) |
+| Installing | [Installer SlateOS](fr/01-installer.md) | [Installing SlateOS](en/01-installing.md) |
 | First steps | [Premiers pas](fr/02-premiers-pas.md) | [First steps](en/02-first-steps.md) |
 | Updates | [Les mises à jour](fr/03-mises-a-jour.md) | [Updates](en/03-updates.md) |
 | Windows programs | [Les programmes Windows](fr/04-programmes-windows.md) | [Windows programs](en/04-windows-programs.md) |
 | Security | [Sécurité](fr/05-securite.md) | [Security](en/05-security.md) |
 | Reporting a problem | [Signaler un problème](fr/06-signaler-un-probleme.md) | [Reporting a problem](en/06-report-a-bug.md) |
 | What this beta gets wrong | [Ce que cette bêta fait encore mal](fr/07-cette-beta.md) | [What this beta still gets wrong](en/07-this-beta.md) |
-| What Raye does not do yet | [Ce que Raye ne fait pas (encore)](fr/08-not-in-raye.md) | [What Raye does not do (yet)](en/08-not-in-raye.md) |
+| What Slate does not do yet | [Ce que Slate ne fait pas (encore)](fr/08-not-in-slate.md) | [What Slate does not do (yet)](en/08-not-in-slate.md) |
 | Installing next to Windows | [Installer à côté de Windows](fr/09-windows-a-cote.md) | [Installing next to Windows](en/09-windows-alongside.md) |
 | For developers | [Pour les développeurs](fr/10-pour-les-developpeurs.md) | [For developers](en/10-for-developers.md) |
 | Chromebooks | [Installer sur un Chromebook](fr/11-chromebooks.md) | [Installing on a Chromebook](en/11-chromebooks.md) |
-| Hyprland | [Hyprland sur Raye : tout changer](fr/12-hyprland.md) | [Hyprland on Raye: change everything](en/12-hyprland.md) |
-| Going live on TikTok | [Passer en direct sur TikTok](fr/13-direct-tiktok.md) | [Go live on TikTok from Raye](en/13-go-live-on-tiktok.md) |
+| Hyprland | [Hyprland sur Slate : tout changer](fr/12-hyprland.md) | [Hyprland on Slate: change everything](en/12-hyprland.md) |
+| Going live on TikTok | [Passer en direct sur TikTok](fr/13-direct-tiktok.md) | [Go live on TikTok from Slate](en/13-go-live-on-tiktok.md) |
 | Community rules | [Règles de la communauté](fr/20-regles-equipe.md) | [Community rules](en/20-team-rules.md) |
 | Moderator guide | [Guide du modérateur](fr/21-guide-moderateur.md) | [Moderator guide](en/21-moderator-guide.md) |
 | Developer guide | [Guide du développeur](fr/22-guide-developpeur.md) | [Developer guide](en/22-developer-guide.md) |
@@ -48,5 +50,5 @@ CC BY-SA 4.0, see `LICENSE`.
 
 ## Links
 
-- Website: https://rayelinux.com
-- Discord: https://discord.gg/rayelinux (questions, bug reports, news)
+- Website: https://slateos.invalid
+- Discord: https://www.slateos.invalid/discord (questions, bug reports, news)

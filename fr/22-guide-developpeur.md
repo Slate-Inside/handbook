@@ -1,6 +1,6 @@
 # Guide du développeur
 
-Les développeurs écrivent du code pour Raye Linux. Cette page est la version
+Les développeurs écrivent du code pour SlateOS. Cette page est la version
 courte de notre façon de travailler.
 
 ## Avant de commencer
@@ -15,10 +15,10 @@ courte de notre façon de travailler.
 
 ## Où se trouve le code
 
-Tous les dépôts sont dans l'organisation Raye-Linux sur GitHub
-(https://github.com/Raye-Linux) : iso, kernel, settings, theme, store, files,
+Tous les dépôts sont dans l'organisation Slate-Inside sur GitHub
+(https://github.com/Slate-Inside) : iso, kernel, settings, theme, store, files,
 update, website, handbook et les autres. Les mêmes dépôts sont copiés sur
-Codeberg, GitLab et le Forgejo de Raye.
+Codeberg, GitLab et le Forgejo de Slate.
 
 ## Comment vous travaillez
 

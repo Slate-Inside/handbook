@@ -1,17 +1,17 @@
 # Installing on a Chromebook
 
-Many Chromebooks with an **Intel or AMD** processor can run Raye. It takes
-more work than a regular PC, and one step is not Raye's: the Chromebook
+Many Chromebooks with an **Intel or AMD** processor can run Slate. It takes
+more work than a regular PC, and one step is not Slate's: the Chromebook
 needs a new firmware (the program that starts the computer), made by a
-community project called **MrChromebox**. Raye does not write it and
+community project called **MrChromebox**. Slate does not write it and
 cannot support it; this page tells you how to use it and what to expect.
 
 Chromebooks with an **ARM** processor (MediaTek, Qualcomm Snapdragon,
-Rockchip) cannot run Raye, and the firmware below does not exist for them.
+Rockchip) cannot run Slate, and the firmware below does not exist for them.
 
 This page follows MrChromebox's own guide (docs.mrchromebox.tech) and the
 community notes at docs.chrultrabook.com. When the two disagree with this
-page, they are right: they are updated more often. Raye has not been tried
+page, they are right: they are updated more often. Slate has not been tried
 on every Chromebook, and some have never been tried at all.
 
 Before anything: **if the Chromebook belongs to a school or a company, stop
@@ -34,7 +34,7 @@ bought: the same board name is sold under several model names.
 3. Note the two columns that matter for the next steps: **RW_LEGACY** and
    **UEFI Firmware (Full ROM)**, and the **WP Method**.
 
-Raye also needs **25 GB** of free space and 3 GB of memory (8 GB
+Slate also needs **25 GB** of free space and 3 GB of memory (8 GB
 recommended). A Chromebook with 32 GB of storage is just enough, one with
 16 GB is not.
 
@@ -46,8 +46,8 @@ synced is lost. Copy what you want to keep to a USB stick or to the cloud.
 
 You also need:
 
-- the **Raye USB stick**, made on another computer as in
-  [Installing Raye Linux](01-installing.md), steps 1 and 2;
+- the **Slate USB stick**, made on another computer as in
+  [Installing SlateOS](01-installing.md), steps 1 and 2;
 - a second USB stick for the backup of the Chromebook's firmware (step 5);
 - the charger, plugged in for the whole time. MrChromebox insists on it:
   some steps refuse to run, or go wrong, on battery.
@@ -76,7 +76,7 @@ type `shell`.
 MrChromebox offers two kinds. Choose before you start the next step.
 
 **UEFI Full ROM** - recommended, when the list shows it for your board.
-The Chromebook then starts like a regular PC: no warning screen, Raye
+The Chromebook then starts like a regular PC: no warning screen, Slate
 starts by itself, the boot order is remembered, and Secure Boot exists.
 What it costs:
 
@@ -91,12 +91,12 @@ start something else. It cannot break the Chromebook and needs no change
 to the write protection. What it costs:
 
 - Every start shows the Developer Mode screen, and you press **Ctrl + L**
-  to start Raye (the firmware script can make that the default, see step 6).
-- The Chromebook remembers no boot order and has no Secure Boot. Raye
+  to start Slate (the firmware script can make that the default, see step 6).
+- The Chromebook remembers no boot order and has no Secure Boot. Slate
   still starts: it keeps a copy of its boot loader in the place a firmware
   looks at when it remembers nothing.
-- Raye's installer cannot share the internal disk with ChromeOS. Installing
-  Raye on it with **Erase this disk** removes ChromeOS, even with RW_LEGACY.
+- Slate's installer cannot share the internal disk with ChromeOS. Installing
+  Slate on it with **Erase this disk** removes ChromeOS, even with RW_LEGACY.
   Do not use **Install next to Windows** on a Chromebook: it was made for
   Windows and has not been tried with ChromeOS.
 - On older generations (the list says **EOL** in the RW_LEGACY column),
@@ -147,9 +147,9 @@ The first start after a Full ROM flash can stay black for up to a minute
 or so: the firmware is testing the memory. Wait 90 seconds before you
 think something is wrong.
 
-## 7. Start the Raye stick
+## 7. Start the Slate stick
 
-Plug in the Raye stick.
+Plug in the Slate stick.
 
 - **Full ROM:** turn the Chromebook on and press **Esc** when the logo
   (a hare) shows. Choose **Boot Menu**, then the USB stick.
@@ -161,19 +161,19 @@ wait three seconds and open the Boot Menu again. Try another port if it
 still does not show. If you end up at a text prompt (the EFI shell), type
 `exit` and press Enter.
 
-The Raye stick shows its menu: choose **Install Raye Linux**, or **Safe
-graphics** if the screen stays black. Raye starts with Secure Boot on or
+The Slate stick shows its menu: choose **Install SlateOS**, or **Safe
+graphics** if the screen stays black. Slate starts with Secure Boot on or
 off; there is nothing to change.
 
 ## 8. Install
 
-The installer works as in [Installing Raye Linux](01-installing.md), step 4.
+The installer works as in [Installing SlateOS](01-installing.md), step 4.
 On the disk page, pick the **internal** disk (often called eMMC, or an
 NVMe drive), not the USB stick, and choose **Erase this disk**.
 
-About **Encrypt Raye with a password**: the security chip of a Chromebook
+About **Encrypt Slate with a password**: the security chip of a Chromebook
 only does what ChromeOS needs, and MrChromebox says it cannot hold a disk
-key for other systems. Encryption still works; expect Raye to ask for the
+key for other systems. Encryption still works; expect Slate to ask for the
 disk password at every start.
 
 When the installer is done, restart and take the stick out.
@@ -181,7 +181,7 @@ When the installer is done, restart and take the stick out.
 <a id="keyboard"></a>
 ## 9. The keyboard
 
-Raye sees that it runs on a Chromebook and sets the top row of keys to do
+Slate sees that it runs on a Chromebook and sets the top row of keys to do
 what the icons on them say:
 
 | Key | What it does |
@@ -198,22 +198,22 @@ what the icons on them say:
 | **Ctrl + Alt + Backspace** | Ctrl + Alt + Delete |
 | **Alt + brightness** | keyboard backlight, when there is one |
 
-Newer Chromebooks do not all have the same top row. Raye reads its order
+Newer Chromebooks do not all have the same top row. Slate reads its order
 from the firmware, so Search + the first key is always F1. If you already
-set up your keys yourself with keyd, Raye leaves your settings alone.
+set up your keys yourself with keyd, Slate leaves your settings alone.
 
 <a id="sound"></a>
 ## 10. Sound
 
 On many Chromebooks the speakers or the microphone do not work right after
-installing. This is not a Raye fault: the sound chips of Chromebooks need
-settings that only ChromeOS carries. Raye shows a notice the first time it
+installing. This is not a Slate fault: the sound chips of Chromebooks need
+settings that only ChromeOS carries. Slate shows a notice the first time it
 finds no sound output.
 
 A community script, **chromebook-linux-audio**, fixes most models. It
 writes into the system's sound settings, so use it knowing that, and only
-on your own installed Raye (not from the stick). It has not been tried on
-Raye. Open a terminal (Konsole) and type, one line at a time:
+on your own installed Slate (not from the stick). It has not been tried on
+Slate. Open a terminal (Konsole) and type, one line at a time:
 
     sudo apt install git
     git clone --depth 1 https://github.com/WeirdTreeThing/chromebook-linux-audio
@@ -238,7 +238,7 @@ What the community notes list for each generation, as of this writing:
 | Comet Lake | the fingerprint reader does not work; some wake up with the lid closed |
 | Tiger Lake, Alder Lake | USB-C may not work (fix below); no fingerprint reader |
 | Alder Lake-N | sound may not work |
-| AMD Stoney Ridge | sound needs a recent kernel; Raye's is recent enough |
+| AMD Stoney Ridge | sound needs a recent kernel; Slate's is recent enough |
 | AMD Picasso | needs `iommu=pt` added to the kernel's start line (below) |
 | AMD Cezanne | the speakers do not work yet |
 | any | fingerprint readers do not work |
@@ -260,7 +260,7 @@ What the community notes list for each generation, as of this writing:
   recovery stick on another computer (Google's **Chromebook Recovery
   Utility**, in Chrome), then start the Chromebook with **Esc + Refresh +
   Power** and plug the stick in when the screen asks.
-- **With Full ROM:** first put the original firmware back. Start Raye, open
+- **With Full ROM:** first put the original firmware back. Start Slate, open
   a terminal and run the same firmware script as in step 6. Choose
   **Restore Stock Firmware**, then the USB backup made in step 5. Then make
   the recovery stick as above.
@@ -274,11 +274,11 @@ before you start.
 
 - **Black screen after flashing:** wait 90 seconds. Then hold Power for 10
   seconds and start again.
-- **A text menu or a black screen instead of Raye's menu** right after a
+- **A text menu or a black screen instead of Slate's menu** right after a
   Full ROM flash: the old ChromeOS loader is still on the disk. Turn the
   Chromebook off and on and press **Esc** at the logo.
 - **The firmware itself is broken:** MrChromebox's guide explains how to
-  recover with a SuzyQ cable or a programmer. Raye cannot help with that
+  recover with a SuzyQ cable or a programmer. Slate cannot help with that
   part.
-- Ask on the Raye Linux Discord, in #help. Give the **board name** (step 1),
+- Ask on the SlateOS Discord, in #help. Give the **board name** (step 1),
   which firmware you chose, and a photo of the screen.

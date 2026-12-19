@@ -3,7 +3,7 @@
 **Settings → System → Advanced** ends with a **For developers** section.
 Nothing in it is on until you turn it on.
 
-- **Developer Mode** unlocks the rest. From your next sign-in, Raye's own
+- **Developer Mode** unlocks the rest. From your next sign-in, Slate's own
   apps also write detailed logs. Turning it off turns Device Portal off.
 - **Device Portal** lets you manage this PC from a browser on the same
   network. See below.

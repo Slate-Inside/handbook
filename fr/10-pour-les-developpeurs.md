@@ -5,7 +5,7 @@
 pas.
 
 - Le **Mode développeur** donne accès au reste. À partir de votre
-  prochaine connexion, les applications de Raye écrivent aussi des
+  prochaine connexion, les applications de Slate écrivent aussi des
   journaux détaillés. Le désactiver éteint le portail d'appareil.
 - Le **Portail d'appareil** permet de gérer ce PC depuis un navigateur sur
   le même réseau. Voir plus bas.

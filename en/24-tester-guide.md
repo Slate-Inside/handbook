@@ -1,6 +1,6 @@
 # Tester guide
 
-Testers (and contributors who help by testing) try Raye Linux before
+Testers (and contributors who help by testing) try SlateOS before
 everyone else and tell us what breaks. A good report is worth as much as a
 fix.
 
@@ -18,7 +18,7 @@ Write the report in the bugs forum, one problem per post:
 1. **What you did**, step by step.
 2. **What you expected.**
 3. **What happened**, with a screenshot or a short video if you can.
-4. **Your PC**: model, GPU, Raye version and channel.
+4. **Your PC**: model, GPU, Slate version and channel.
 5. **Logs** when the guide asks for them (`journalctl -b` or the app's log).
 
 Search the forum first: if someone has the same problem, add your PC and what

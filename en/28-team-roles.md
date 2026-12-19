@@ -2,7 +2,7 @@
 
 ## The roles
 
-**Developer.** Developers write code for Raye Linux: the desktop, the apps,
+**Developer.** Developers write code for SlateOS: the desktop, the apps,
 the website and the tools. You work on the dev branch of the repositories,
 send pull requests, run the tests before you ask for a review, and take one
 task at a time. Everything is clean-room: you never copy code or settings
@@ -18,12 +18,12 @@ answer reports, warn, time out, kick or ban with the RivenBot commands, and
 always give a reason. You start in probation: you can see and learn, and the
 owner ends it when you are ready.
 
-**Translator.** Translators make Raye Linux, its apps and its site speak your
+**Translator.** Translators make SlateOS, its apps and its site speak your
 language. You work on translation files in the repositories, keep the same
-tone and the same terms as the rest of Raye, and check your text in the real
+tone and the same terms as the rest of Slate, and check your text in the real
 interface before you send it. A GitHub account is needed.
 
-**Tester.** Testers try Raye Linux before everyone else, on the private beta,
+**Tester.** Testers try SlateOS before everyone else, on the private beta,
 the public beta or the Dev channel, and report what breaks with a clear
 description, the steps and the logs.
 

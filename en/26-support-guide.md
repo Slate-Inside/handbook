@@ -1,13 +1,13 @@
 # Support guide
 
 Support is helping people who have a problem, mostly in the help forum on
-Discord. You are the first face of Raye for many people.
+Discord. You are the first face of Slate for many people.
 
 ## How to answer
 
 1. **Be kind and patient.** Many people are coming from Windows and are
    nervous.
-2. **Ask one clear question at a time**: which Raye version and channel,
+2. **Ask one clear question at a time**: which Slate version and channel,
    which PC, what exactly happened.
 3. **Give steps, not a lecture**: numbered, no terminal unless there is no
    other way. Point to the right handbook page.
@@ -24,7 +24,7 @@ Discord. You are the first face of Raye for many people.
   may be written down already.
 - **Updates**, **Installing**, **Windows programs**: the three subjects most
   people ask about.
-- The Raye Assistant in the help channel answers the common questions: you can
+- The Slate Assistant in the help channel answers the common questions: you can
   correct it when it is wrong.
 
 ## What you do not do

@@ -11,8 +11,8 @@ owner picks your specialty and the line on your card says what you do.
 2. **Share files in the open formats** whenever you can: SVG for icons and
    logos, PNG for screenshots, plain text or Markdown for writing, a link for
    video. Keep the source file.
-3. **Respect Raye's look**: the icons follow the colour scheme, the purple
-   accent (#7B3CFF) is the signature, and small icons stay readable at 16 px.
+3. **Respect Slate's look**: the icons follow the colour scheme, the purple
+   accent (#666B77) is the signature, and small icons stay readable at 16 px.
    Look at the existing apps before you start.
 4. **Honest work only**: nothing taken from another distribution's artwork,
    nothing you do not have the right to share. Say where every font, picture

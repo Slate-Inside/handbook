@@ -1,6 +1,6 @@
 # Guide du traducteur
 
-Les traducteurs font parler Raye Linux dans votre langue : le bureau, les
+Les traducteurs font parler SlateOS dans votre langue : le bureau, les
 applications, le site et ce manuel.
 
 ## Avant de commencer
@@ -15,7 +15,7 @@ applications, le site et ce manuel.
    application, une page).
 2. Travaillez dans les fichiers de traduction du dépôt, sur la branche `dev`,
    et envoyez une pull request vers `dev`.
-3. Gardez les **mêmes termes** que le reste de Raye : regardez ce que disent
+3. Gardez les **mêmes termes** que le reste de Slate : regardez ce que disent
    déjà les autres pages et applications avant d'inventer un mot.
 4. Gardez le **même ton** : des mots courts et simples, pour des personnes
    venant de Windows. Pas de jargon quand un mot simple suffit.

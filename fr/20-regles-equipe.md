@@ -1,6 +1,6 @@
 # Règles de la communauté
 
-Ces règles s'appliquent à tout le monde sur le Discord Raye Linux, dans les
+Ces règles s'appliquent à tout le monde sur le Discord SlateOS, dans les
 dépôts et sur le site : membres, équipe et propriétaire. Les modérateurs les
 appliquent ; ils ne les inventent pas au fil de l'eau.
 
@@ -28,7 +28,7 @@ appliquent ; ils ne les inventent pas au fil de l'eau.
 9. **Respectez les décisions** : si un modérateur vous avertit, arrêtez. Si
    vous pensez que c'est une erreur, dites-le calmement dans un ticket, pas
    dans le salon.
-10. **Utilisez vos propres mots avec le Raye Assistant** : n'essayez pas de le
+10. **Utilisez vos propres mots avec le Slate Assistant** : n'essayez pas de le
     piéger.
 
 ## Ce qui se passe quand une règle est enfreinte
@@ -47,7 +47,7 @@ de données privées, logiciel malveillant, haine). Chaque sanction a une raison
 
 ## Membres de l'équipe
 
-Si vous faites partie de l'équipe Raye, une sanction donnée par un modérateur
+Si vous faites partie de l'équipe Slate, une sanction donnée par un modérateur
 humain coûte aussi des points de Trust Score (voir **Rôles et niveaux**). Ces
 retraits sont volontairement petits : un avertissement coûte 2 points, un
 timeout 4, une expulsion 8, un bannissement 15, et jamais plus de 10 points

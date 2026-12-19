@@ -24,7 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 VERSION = (ROOT / "VERSION").read_text().strip()
 README = (ROOT / "README.md").read_text()
 
-PRODUCT = "Raye Linux"
+PRODUCT = "SlateOS"
 FRENCH = VERSION.replace("Beta", "Bêta")
 PAGES = sorted(p for p in ROOT.rglob("*.md") if p.name != "README.md")
 
@@ -90,7 +90,7 @@ def test_mirrors_the_iso_version():
 
 
 # The launcher of the tree runs ONE command for this repo
-# (raye_tests_suites.py: handbook/version), and that table is in another
+# (slate_tests_suites.py: handbook/version), and that table is in another
 # repo. A second test file left to be registered there is a second file
 # nobody runs, so this one runs them all.
 #

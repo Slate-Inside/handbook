@@ -1,6 +1,6 @@
 # Translator guide
 
-Translators make Raye Linux speak your language: the desktop, the apps, the
+Translators make SlateOS speak your language: the desktop, the apps, the
 website and this handbook.
 
 ## Before you start
@@ -14,7 +14,7 @@ website and this handbook.
    page).
 2. Work in the translation files of the repository, on the `dev` branch, and
    send a pull request against `dev`.
-3. Keep the **same terms** as the rest of Raye: look at what the other pages
+3. Keep the **same terms** as the rest of Slate: look at what the other pages
    and apps already say before you invent a word.
 4. Keep the **same tone**: short, plain words, for people coming from
    Windows. No jargon where a plain word works.

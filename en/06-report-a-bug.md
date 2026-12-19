@@ -3,8 +3,8 @@
 This is a beta, so the most useful thing you can do with it is say what
 went wrong. Two doors, both read:
 
-- an issue at **https://github.com/Raye-Linux/releases/issues**
-- an e-mail to **bonjour@rayelinux.com**
+- an issue at **https://github.com/Slate-Inside/releases/issues**
+- an e-mail to **bonjour@slateos.invalid**
 
 ## What to write
 
@@ -22,16 +22,16 @@ phone if the computer is stuck.
 
 **Settings → System → About** has a **Copy** button next to each of its
 two blocks. The first copies the computer - processor, memory, graphics,
-storage, model. The second copies Raye's own side, including the
+storage, model. The second copies Slate's own side, including the
 **Version** line, which says exactly which build you are on. Paste both
 into the report and nobody has to ask.
 
-## After the violet screen
+## After the grey screen
 
-When the screen turns violet and the computer restarts by itself, Raye
+When the screen turns grey and the computer restarts by itself, Slate
 writes a report of it. The notification that follows has a **Details**
 button, which opens the report; it also sits in
-`~/.local/share/raye/crash-reports/`, one text file per restart, named
+`~/.local/share/slate/crash-reports/`, one text file per restart, named
 after the date and the time. Attach the newest one.
 
 The details of some problems can only be read as root. The notification
@@ -39,7 +39,7 @@ says so and gives the path when that happens.
 
 ## If the installation itself failed
 
-Once Raye is installed, setup leaves its own log in
+Once Slate is installed, setup leaves its own log in
 `/var/log/installer/session.log`, readable only as root. On a
 computer where setup never finished there is no such file: write down
 what the last screen said, and at which step.
@@ -47,6 +47,6 @@ what the last screen said, and at which step.
 ## One thing not to send
 
 Nothing here needs a password, and nothing here needs your **recovery
-key**. No Raye report contains either. If you are copying files out of
-your home folder to attach them, leave `.local/share/raye/recovery-key` where it
+key**. No Slate report contains either. If you are copying files out of
+your home folder to attach them, leave `.local/share/slate/recovery-key` where it
 is - see [Security](05-security.md).

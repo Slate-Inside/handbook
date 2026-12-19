@@ -1,6 +1,6 @@
 # Les mises à jour
 
-Raye se met à jour tout seul, sans vous déranger.
+Slate se met à jour tout seul, sans vous déranger.
 
 - Les **correctifs de sécurité** s'installent d'eux-mêmes, en arrière-plan.
 - Les **autres mises à jour** sont téléchargées quand c'est un bon moment :
@@ -13,17 +13,17 @@ Raye se met à jour tout seul, sans vous déranger.
   **Redémarrage requis**, et elles s'installent quand vous choisissez
   **Mettre à jour et redémarrer** dans Démarrer, ou **Redémarrer
   maintenant** dans la notification ou dans les Paramètres.
-- Avant chaque mise à jour, Raye garde une **sauvegarde du système**. Si une
+- Avant chaque mise à jour, Slate garde une **sauvegarde du système**. Si une
   mise à jour pose problème, **Paramètres → Système → Récupération** remet
   le système comme avant.
 
-Tout se voit dans **Paramètres → Raye Update** : ce qui attend, la dernière
+Tout se voit dans **Paramètres → Slate Update** : ce qui attend, la dernière
 vérification, et le bouton **Installer maintenant** quand rien ne demande
 de redémarrage, pour ne pas attendre le prochain bon moment.
 
 ## Mettre les mises à jour en pause
 
-Dans **Paramètres → Raye Update**, choisissez de **1 à 5 semaines**, puis
+Dans **Paramètres → Slate Update**, choisissez de **1 à 5 semaines**, puis
 **Suspendre**. Pendant la pause, rien n'est vérifié ni téléchargé, sauf les
 correctifs de sécurité, qui continuent de s'installer. **Reprendre les mises
 à jour** met fin à la pause quand vous voulez.

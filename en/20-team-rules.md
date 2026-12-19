@@ -1,6 +1,6 @@
 # Community rules
 
-These rules apply to everyone on the Raye Linux Discord, the repositories and
+These rules apply to everyone on the SlateOS Discord, the repositories and
 the website: members, the team and the owner. Moderators apply them; they do
 not make them up as they go.
 
@@ -20,7 +20,7 @@ not make them up as they go.
    for a task, never farm points.
 9. **Respect the decisions**: if a moderator warns you, stop. If you think it
    is a mistake, say so calmly in a ticket, not in the channel.
-10. **Use your own words with the Raye Assistant**: do not try to trick it.
+10. **Use your own words with the Slate Assistant**: do not try to trick it.
 
 ## What happens when a rule is broken
 
@@ -37,7 +37,7 @@ malware, hate). Every sanction has a written reason and can be reviewed.
 
 ## Team members
 
-If you are in the Raye Team, a sanction given by a human moderator also costs
+If you are in the Slate Team, a sanction given by a human moderator also costs
 Trust Score points (see **Roles and levels**). It is meant to be small: a
 warning is 2 points, a timeout 4, a kick 8, a ban 15, and never more than 10
 points a day. Sanctions from the bot's own automatic filters do not count.
