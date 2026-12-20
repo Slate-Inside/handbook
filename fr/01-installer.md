@@ -14,7 +14,7 @@
 ## 1. Télécharger l'image
 
 Téléchargez l'image de Slate (le fichier `.iso`, environ 2,9 Go) sur
-slateos.invalid. Pour être sûr que le téléchargement est complet, sa taille
+slateinside.com. Pour être sûr que le téléchargement est complet, sa taille
 doit correspondre à celle de la page de téléchargement, et son SHA-256 à
 celui qui y est indiqué.
 

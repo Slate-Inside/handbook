@@ -59,7 +59,7 @@ réinitialisées.
 
 Désormais Slate garde le noyau signé d'Ubuntu en secours tant que la clé
 n'est pas réellement enrôlée. La clé (partie publique) est aussi sur
-https://dl.slateos.invalid/keys/ ; le noyau et ses modules sont toujours
+https://dl.slateinside.com/keys/ ; le noyau et ses modules sont toujours
 signés, rien n'a besoin d'être laissé non signé.
 
 ## Démarrer sur Windows

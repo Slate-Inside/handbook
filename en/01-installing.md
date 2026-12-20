@@ -14,7 +14,7 @@
 ## 1. Download the image
 
 Download the Slate image (the `.iso` file, about 2.9 GB) from
-slateos.invalid. To be sure the download is complete, its size must match the
+slateinside.com. To be sure the download is complete, its size must match the
 one on the download page, and its SHA-256 must match the one shown there.
 
 ## 2. Make the USB stick

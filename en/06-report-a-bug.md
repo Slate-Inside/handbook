@@ -4,7 +4,7 @@ This is a beta, so the most useful thing you can do with it is say what
 went wrong. Two doors, both read:
 
 - an issue at **https://github.com/Slate-Inside/releases/issues**
-- an e-mail to **bonjour@slateos.invalid**
+- an e-mail to **bonjour@slateinside.com**
 
 ## What to write
 

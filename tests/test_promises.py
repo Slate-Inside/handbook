@@ -316,7 +316,7 @@ def test_the_address_to_write_to_is_the_release_one():
         assert page.is_file(), f"{page.relative_to(ROOT)} is missing"
         text = page.read_text(encoding="utf-8")
         urls = set(re.findall(r"https://github\.com/Slate-Inside/\S*?/issues", text))
-        mails = set(re.findall(r"[a-z0-9.]+@slateos\.invalid", text))
+        mails = set(re.findall(r"[a-z0-9.]+@slateinside\.com", text))
         assert urls, f"{page.relative_to(ROOT)} gives no issue tracker"
         assert mails, f"{page.relative_to(ROOT)} gives no e-mail address"
         for where in urls | mails:

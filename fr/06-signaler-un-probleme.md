@@ -4,7 +4,7 @@ C'est une version bêta : la chose la plus utile que vous puissiez en
 faire, c'est dire ce qui a mal tourné. Deux portes, lues toutes les deux :
 
 - un ticket sur **https://github.com/Slate-Inside/releases/issues**
-- un courriel à **bonjour@slateos.invalid**
+- un courriel à **bonjour@slateinside.com**
 
 ## Quoi écrire
 

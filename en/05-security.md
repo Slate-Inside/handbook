@@ -52,7 +52,7 @@ keys were reset.
 
 From now on Slate keeps Ubuntu's signed kernel as a fallback until the key
 is really enrolled. The key (public part) is also at
-https://dl.slateos.invalid/keys/ ; the kernel and its modules are always
+https://dl.slateinside.com/keys/ ; the kernel and its modules are always
 signed, so nothing needs to be left unsigned.
 
 ## Starting Windows
